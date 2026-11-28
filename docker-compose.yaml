@@ -8,6 +8,7 @@ services:
       - ./upload:/var/www/html/upload
     networks:
       - backend-net
+      - frontend-net
     depends_on:
       - mariadb
 
