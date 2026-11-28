@@ -1,0 +1,128 @@
+/* English description: Global frontend CSS entry that imports Nuxt UI, Tailwind, tokens, and app-wide light-theme base styles. */
+
+@import "tailwindcss";
+@source "../../../src/**/*.{vue,ts}";
+@import "@nuxt/ui";
+@import "./tokens.css";
+
+html {
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+  background: var(--bg-base);
+  color: var(--text-primary);
+}
+
+/* ──────────────────────────────────────────────────────────── 
+   Global base styles — dùng tokens từ tokens.css
+   ──────────────────────────────────────────────────────────── */
+
+body {
+  font-family: var(--font-primary);
+  font-size: var(--text-body);
+  line-height: var(--leading-normal);
+  color: var(--text-primary);
+  min-height: 100vh;
+  background: var(--bg-base);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.border {
+  border-width: 0px;
+}
+.border-b {
+  border-bottom-width: 0px;
+}
+a {
+  text-decoration: none;
+}
+
+/* Guest layout helpers */
+.guest-hero-panel {
+  background:
+    radial-gradient(circle at 0% 100%, rgba(255, 255, 255, 0.15), transparent 26%),
+    radial-gradient(circle at 100% 0%, rgba(245, 158, 11, 0.2), transparent 28%),
+    linear-gradient(180deg, #0d1b5e 0%, #1430c2 55%, #1f39d7 100%);
+}
+
+.soft-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.hero-glow {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-glow::after {
+  content: "";
+  position: absolute;
+  inset: auto -15% -30% auto;
+  width: 340px;
+  height: 340px;
+  border-radius: 999px;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.35), transparent 64%);
+  pointer-events: none;
+}
+
+.mock-media {
+  background:
+    linear-gradient(140deg, rgba(20, 48, 194, 0.95), rgba(15, 27, 94, 0.92)),
+    linear-gradient(40deg, rgba(245, 158, 11, 0.22), transparent);
+}
+
+.mock-image {
+  background:
+    radial-gradient(circle at 20% 15%, rgba(255, 255, 255, 0.28), transparent 24%),
+    linear-gradient(180deg, color-mix(in srgb, var(--bg-brand) 8%, transparent) 0%, #f0f4ff 50%, #e8eeff 100%);
+}
+
+.app-icon-shell {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  color: var(--text-secondary);
+  transition:
+    border-color 0.18s ease,
+    background-color 0.18s ease,
+    color 0.18s ease,
+    box-shadow 0.18s ease,
+    transform 0.18s ease;
+}
+
+.app-icon-shell:hover {
+  border-color: color-mix(in srgb, var(--bg-brand) 16%, transparent);
+  background: color-mix(in srgb, var(--bg-brand) 6%, transparent);
+  color: var(--bg-brand);
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--bg-brand) 12%, transparent);
+}
+
+.app-icon-shell:focus-visible {
+  outline: none;
+  box-shadow:
+    0 0 0 3px color-mix(in srgb, var(--bg-brand) 12%, transparent),
+    0 10px 22px color-mix(in srgb, var(--bg-brand) 8%, transparent);
+}
+
+.app-icon-shell--active {
+  border-color: var(--bg-brand);
+  background: var(--bg-brand);
+  color: #ffffff;
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--bg-brand) 20%, transparent);
+}
+
+.app-icon-shell--active:hover {
+  color: #ffffff;
+}
+
+.app-icon-shell--soft {
+  border-color: #e2e8f0;
+}

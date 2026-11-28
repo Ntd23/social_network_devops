@@ -1,0 +1,592 @@
+<?php
+require_once dirname(__DIR__, 3) . '/assets/includes/vnseea_job_applications.php';
+// English description: Handles job creation, editing, applications, searches, and applicant retrieval for the v2 API.
+// +------------------------------------------------------------------------+
+// | @author Deen Doughouz (DoughouzForest)
+// | @author_url 1: http://www.hisotechgroup.com
+// | @author_url 2: http://codecanyon.net/user/doughouzforest
+// | @author_email: wowondersocial@gmail.com   
+// +------------------------------------------------------------------------+
+// | WoWonder - The Ultimate Social Networking Platform
+// | Copyright (c) 2018 WoWonder. All rights reserved.
+// +------------------------------------------------------------------------+
+$response_data = array(
+    'api_status' => 400
+);
+
+$required_fields =  array(
+                        'create',
+                        'edit',
+                        'apply',
+                        'search',
+                        'detail',
+                        'get_apply',
+                        'get'
+                    );
+
+$job_type = array('full_time','part_time','internship','volunteer','contract');
+$salary_date = array('per_hour','per_day','per_week','per_month','per_year');
+$question_type = array('free_text_question','yes_no_question','multiple_choice_question');
+
+if (!empty($_POST['type']) && in_array($_POST['type'], $required_fields)) {
+    if ($_POST['type'] == 'create') {
+        if (!empty($_POST['job_title']) && !empty($_POST['description']) && !empty($_POST['location']) && !empty($_POST['job_type']) && in_array($_POST['job_type'], $job_type) && !empty($_POST['category']) && in_array($_POST['category'], array_keys($wo['job_categories']))) {
+            $page_id = 0;
+            $page_data = null;
+            $page_requested = isset($_POST['page_id']) && trim((string)$_POST['page_id']) !== '' && trim((string)$_POST['page_id']) !== '0';
+            $page_owner_valid = !$page_requested;
+            if ($page_requested && is_numeric($_POST['page_id']) && (int)$_POST['page_id'] > 0) {
+                $page_id = (int)Wo_Secure($_POST['page_id']);
+                $page_data = $db->where('page_id', $page_id)->getOne(T_PAGES);
+                $page_owner_valid = !empty($page_data) && (int)$page_data->user_id === (int)$wo['user']['id'];
+            }
+
+        if ($page_owner_valid) {
+
+	    		$insert_array = array();
+
+	    		if (!empty($_POST['job_title'])) {
+	    			$insert_array['title'] = Wo_Secure($_POST['job_title']);
+	    		}
+	    		if (!empty($_POST['location'])) {
+	    			$insert_array['location'] = Wo_Secure($_POST['location']);
+	    		}
+	    		if (!empty($_POST['lat'])) {
+	    			$insert_array['lat'] = Wo_Secure($_POST['lat']);
+	    		}
+	    		if (!empty($_POST['lng'])) {
+	    			$insert_array['lng'] = Wo_Secure($_POST['lng']);
+	    		}
+	    		if (!empty($_POST['minimum']) && is_numeric($_POST['minimum']) && $_POST['minimum'] > 0) {
+	    			$insert_array['minimum'] = Wo_Secure($_POST['minimum']);
+	    		}
+	    		if (!empty($_POST['maximum']) && is_numeric($_POST['maximum']) && $_POST['maximum'] > 0) {
+	    			$insert_array['maximum'] = Wo_Secure($_POST['maximum']);
+	    		}
+	    		if (!empty($_POST['salary_date']) && in_array($_POST['salary_date'], $salary_date)) {
+	    			$insert_array['salary_date'] = Wo_Secure($_POST['salary_date']);
+	    		}
+	    		if (!empty($_POST['job_type'])) {
+	    			$insert_array['job_type'] = Wo_Secure($_POST['job_type']);
+	    		}
+	    		if (!empty($_POST['category'])) {
+	    			$insert_array['category'] = Wo_Secure($_POST['category']);
+	    		}
+
+                if (isset($_POST['currency'])) {
+                    if (in_array($_POST['currency'], array_keys($wo['currencies']))) {
+                        $insert_array['currency'] = Wo_Secure($_POST['currency']);
+                    }
+                }
+
+	    		if (!empty($_POST['question_one'])) {
+	    			if (!empty($_POST['question_one_type']) && in_array($_POST['question_one_type'], $question_type)) {
+	    				if ($_POST['question_one_type'] != 'multiple_choice_question') {
+	    					$insert_array['question_one'] = Wo_Secure($_POST['question_one']);
+	    					$insert_array['question_one_type'] = Wo_Secure($_POST['question_one_type']);
+	    				}
+	    				elseif ($_POST['question_one_type'] == 'multiple_choice_question' && !empty($_POST['question_one_answers'])) {
+	    					$insert_array['question_one'] = Wo_Secure($_POST['question_one']);
+	    					$insert_array['question_one_type'] = Wo_Secure($_POST['question_one_type']);
+	    					$answers = explode(',', $_POST['question_one_answers']);
+	    					$answers = (object) $answers;
+	    					$insert_array['question_one_answers'] = json_encode($answers);
+	    				}
+	    			}
+	    		}
+
+	    		if (!empty($_POST['question_two'])) {
+	    			if (!empty($_POST['question_two_type']) && in_array($_POST['question_two_type'], $question_type)) {
+	    				if ($_POST['question_two_type'] != 'multiple_choice_question') {
+	    					$insert_array['question_two'] = Wo_Secure($_POST['question_two']);
+	    					$insert_array['question_two_type'] = Wo_Secure($_POST['question_two_type']);
+	    				}
+	    				elseif ($_POST['question_two_type'] == 'multiple_choice_question' && !empty($_POST['question_two_answers'])) {
+	    					$insert_array['question_two'] = Wo_Secure($_POST['question_two']);
+	    					$insert_array['question_two_type'] = Wo_Secure($_POST['question_two_type']);
+	    					$answers = explode(',', $_POST['question_two_answers']);
+	    					$answers = (object) $answers;
+	    					$insert_array['question_two_answers'] = json_encode($answers);
+	    				}
+	    			}
+	    		}
+
+	    		if (!empty($_POST['question_three'])) {
+	    			if (!empty($_POST['question_three_type']) && in_array($_POST['question_three_type'], $question_type)) {
+	    				if ($_POST['question_three_type'] != 'multiple_choice_question') {
+	    					$insert_array['question_three'] = Wo_Secure($_POST['question_three']);
+	    					$insert_array['question_three_type'] = Wo_Secure($_POST['question_three_type']);
+	    				}
+	    				elseif ($_POST['question_three_type'] == 'multiple_choice_question' && !empty($_POST['question_three_answers'])) {
+	    					$insert_array['question_three'] = Wo_Secure($_POST['question_three']);
+	    					$insert_array['question_three_type'] = Wo_Secure($_POST['question_three_type']);
+	    					$answers = explode(',', $_POST['question_three_answers']);
+	    					$answers = (object) $answers;
+	    					$insert_array['question_three_answers'] = json_encode($answers);
+	    				}
+	    			}
+			}
+
+			if (!empty($_POST['description'])) {
+				$insert_array['description'] = Wo_Secure($_POST['description']);
+			}
+
+			$insert_array['image'] = '';
+                $uploaded_image = '';
+                $job_upload_failed = false;
+
+			if (!empty($_POST['image_type']) && $_POST['image_type'] == 'cover') {
+                    $owner_cover = $page_id > 0
+                        ? (!empty($page_data->cover) ? $page_data->cover : '')
+                        : (!empty($wo['user']['cover_org']) ? $wo['user']['cover_org'] : (!empty($wo['user']['cover']) ? $wo['user']['cover'] : ''));
+				$insert_array['image'] = $owner_cover;
+                    $insert_array['image_type'] = 'cover';
+			}
+			elseif (!empty($_POST['image_type']) && $_POST['image_type'] == 'upload') {
+                    if (empty($_FILES['thumbnail']) || empty($_FILES['thumbnail']['tmp_name'])) {
+                        $job_upload_failed = true;
+                    }
+                    else {
+				    $fileInfo = array(
+                            'file' => $_FILES["thumbnail"]["tmp_name"],
+                            'name' => $_FILES['thumbnail']['name'],
+                            'size' => $_FILES["thumbnail"]["size"],
+                            'type' => $_FILES["thumbnail"]["type"],
+                            'types' => 'jpeg,jpg,png,bmp'
+                        );
+                        $media = Wo_ShareFile($fileInfo);
+                        if (empty($media) || empty($media['filename'])) {
+                            $job_upload_failed = true;
+                        }
+                        else {
+                            $uploaded_image = $media['filename'];
+                            $insert_array['image'] = $uploaded_image;
+                            $insert_array['image_type'] = 'upload';
+                        }
+                    }
+			}
+
+                if ($job_upload_failed) {
+                    $response_data = array(
+                        'api_status' => 422,
+                        'error_code' => 'job_upload_failed',
+                        'message' => 'Unable to upload the selected job image.',
+                        'errors' => array(
+                            'error_id' => 'job_upload_failed',
+                            'error_text' => 'Unable to upload the selected job image.'
+                        )
+                    );
+                }
+                else {
+                    $insert_array['page_id'] = $page_id;
+				$insert_array['user_id'] = $page_id > 0 ? (int)$page_data->user_id : (int)$wo['user']['id'];
+				$insert_array['time'] = time();
+
+                    $db->startTransaction();
+                    $job_create_committed = false;
+                    try {
+				    $job_id = $db->insert(T_JOB, $insert_array);
+                        if (empty($job_id)) {
+                            throw new RuntimeException('job_insert_failed');
+                        }
+
+				    $post_id = $db->insert(T_POSTS, array(
+                            'page_id' => $page_id,
+                            'user_id' => $page_id > 0 ? 0 : $wo['user']['id'],
+                            'postText' => $insert_array['title'],
+                            'job_id' => $job_id,
+                            'postType' => 'job',
+                            'postPrivacy' => '0',
+                            'time' => time()
+                        ));
+                        if (empty($post_id)) {
+                            throw new RuntimeException('job_post_insert_failed');
+                        }
+                        if (!$db->where('id', $post_id)->update(T_POSTS, array('post_id' => $post_id))) {
+                            throw new RuntimeException('job_post_finalize_failed');
+                        }
+                        if (!$db->commit()) {
+                            throw new RuntimeException('job_commit_failed');
+                        }
+                        $job_create_committed = true;
+                    }
+                    catch (Throwable $exception) {
+                        $db->rollback();
+                        if ($uploaded_image !== '') {
+                            @Wo_DeleteFromToS3($uploaded_image);
+                        }
+                        error_log('[vnseea_job_create] code=' . $exception->getMessage());
+                        $response_data = array(
+                            'api_status' => 500,
+                            'error_code' => 'job_create_failed',
+                            'message' => 'Unable to create the job right now.',
+                            'errors' => array(
+                                'error_id' => 'job_create_failed',
+                                'error_text' => 'Unable to create the job right now.'
+                            )
+                        );
+                    }
+                    if ($job_create_committed) {
+				    $post = Wo_PostData($post_id);
+				    if (!empty($post['job']) && !empty($post['job']['image'])) {
+					    $post['job']['image'] = Wo_GetMedia($post['job']['image']);
+				    }
+				    $response_data = array(
+                            'api_status' => 200,
+                            'job_id' => $job_id,
+                            'post_id' => $post_id,
+                            'data' => $post
+                        );
+                    }
+                }
+	    	}
+	    	else{
+	    		$error_code    = 6;
+	            $error_message = 'Page not found';
+	    	}
+    	}
+    	else{
+    		$error_code    = 5;
+            $error_message = 'Please check your details.';
+    	}
+    }
+
+    if ($_POST['type'] == 'edit') {
+    	if (!empty($_POST['job_id']) && is_numeric($_POST['job_id']) && $_POST['job_id'] > 0) {
+	        $job = Wo_GetJobById($_POST['job_id']);
+	        if (!empty($job) && ($job['page']['is_page_onwer'] || $job['user_id'] == $wo['user']['id'])) {
+
+	            $insert_array = array();
+
+	            if (!empty($_POST['job_title'])) {
+	                $insert_array['title'] = Wo_Secure($_POST['job_title']);
+	            }
+	            if (!empty($_POST['location'])) {
+	                $insert_array['location'] = Wo_Secure($_POST['location']);
+	            }
+	            if (!empty($_POST['minimum']) && is_numeric($_POST['minimum']) && $_POST['minimum'] > 0) {
+	                $insert_array['minimum'] = Wo_Secure($_POST['minimum']);
+	            }
+	            if (!empty($_POST['maximum']) && is_numeric($_POST['maximum']) && $_POST['maximum'] > 0) {
+	                $insert_array['maximum'] = Wo_Secure($_POST['maximum']);
+	            }
+	            if (!empty($_POST['salary_date']) && in_array($_POST['salary_date'], $salary_date)) {
+	                $insert_array['salary_date'] = Wo_Secure($_POST['salary_date']);
+	            }
+	            if (!empty($_POST['job_type'])) {
+	                $insert_array['job_type'] = Wo_Secure($_POST['job_type']);
+	            }
+	            if (!empty($_POST['category'])) {
+	                $insert_array['category'] = Wo_Secure($_POST['category']);
+	            }
+	            if (!empty($_POST['description'])) {
+	                $insert_array['description'] = Wo_Secure($_POST['description']);
+	            }
+
+	            $db->where('id',$job['id'])->update(T_JOB,$insert_array);
+	            $response_data = array(
+			                        'api_status' => 200,
+			                        'message_data' => 'job successfully edited'
+			                    );
+	        }
+	        else{
+	        	$error_code    = 9;
+	            $error_message = 'job not found';
+	        }
+	    }
+	    else{
+	    	$error_code    = 8;
+		    $error_message = 'job_id can not be empty';
+	    }
+    }
+
+    if ($_POST['type'] == 'apply') {
+        if (!empty($_POST['job_id']) && is_numeric($_POST['job_id']) && $_POST['job_id'] > 0) {
+            $job = Wo_GetJobById($_POST['job_id']);
+            if (empty($job)) {
+                $response_data = array(
+                    'api_status' => 404,
+                    'error_code' => 'job_not_found',
+                    'message' => 'Job not found.'
+                );
+            } elseif (VNSEEA_CanManageJobApplications($job, $wo['user']['id'])) {
+                $response_data = array(
+                    'api_status' => 403,
+                    'error_code' => 'job_owner_cannot_apply',
+                    'message' => 'You cannot apply to your own job.'
+                );
+            } elseif (
+                VNSEEA_IsValidJobApplicationContact($_POST)
+                && empty($job['apply'])
+            ) {
+                $insert = true;
+                $insert_data = array();
+
+                foreach (array('one', 'two', 'three') as $question_key) {
+                    $question_field = 'question_' . $question_key;
+                    if (empty($job[$question_field])) {
+                        continue;
+                    }
+                    $answer_field = $question_field . '_answer';
+                    $validated_answer = VNSEEA_ValidateJobQuestionAnswer(
+                        isset($job[$question_field . '_type']) ? $job[$question_field . '_type'] : '',
+                        isset($job[$question_field . '_answers']) ? $job[$question_field . '_answers'] : array(),
+                        isset($_POST[$answer_field]) ? $_POST[$answer_field] : ''
+                    );
+                    if ($validated_answer === false) {
+                        $insert = false;
+                        break;
+                    }
+                    $insert_data[$answer_field] = Wo_Secure($validated_answer);
+                }
+
+                if ($insert) {
+                    $insert_data['user_name'] = Wo_Secure($_POST['user_name']);
+                    $insert_data['phone_number'] = Wo_Secure($_POST['phone_number']);
+                    $insert_data['location'] = Wo_Secure($_POST['location']);
+                    $insert_data['email'] = Wo_Secure($_POST['email']);
+                    $insert_data['job_id'] = Wo_Secure($_POST['job_id']);
+                    $insert_data['user_id'] = $wo['user']['id'];
+                    $insert_data['page_id'] = $job['page_id'];
+                    $insert_data['time'] = time();
+
+                    if (!empty($_POST['position'])) {
+                        $insert_data['position'] = Wo_Secure($_POST['position']);
+                    }
+                    if (!empty($_POST['where_did_you_work'])) {
+                        $insert_data['where_did_you_work'] = Wo_Secure($_POST['where_did_you_work']);
+                    }
+                    if (!empty($_POST['experience_description'])) {
+                        $insert_data['experience_description'] = Wo_Secure($_POST['experience_description']);
+                    }
+                    if (
+                        !empty($_POST['position'])
+                        && !empty($_POST['where_did_you_work'])
+                        && !empty($_POST['experience_start_date'])
+                    ) {
+                        $insert_data['experience_start_date'] = Wo_Secure($_POST['experience_start_date']);
+                    } else {
+                        $insert_data['experience_start_date'] = '';
+                    }
+                    if (!empty($_POST['i_currently_work']) && $_POST['i_currently_work'] === 'on') {
+                        $insert_data['experience_end_date'] = '';
+                    } elseif (
+                        !empty($_POST['position'])
+                        && !empty($_POST['where_did_you_work'])
+                        && !empty($_POST['experience_end_date'])
+                    ) {
+                        $insert_data['experience_end_date'] = Wo_Secure($_POST['experience_end_date']);
+                    } else {
+                        $insert_data['experience_end_date'] = '';
+                    }
+
+                    $application_id = $db->insert(T_JOB_APPLY, $insert_data);
+                    if (empty($application_id)) {
+                        $response_data = array(
+                            'api_status' => 500,
+                            'error_code' => 'job_application_failed',
+                            'message' => 'Unable to submit the application.'
+                        );
+                    } else {
+                        $recipient_id = VNSEEA_GetJobOwnerId($job);
+                        if ($recipient_id > 0) {
+                            Wo_RegisterNotification(array(
+                                'recipient_id' => $recipient_id,
+                                'type' => 'apply_job',
+                                'url' => 'index.php?link1=post&id=' . (!empty($job['post_id']) ? $job['post_id'] : 0)
+                            ));
+                        }
+                        $response_data = array(
+                            'api_status' => 200,
+                            'application_id' => $application_id,
+                            'message_data' => 'Applied job successfully'
+                        );
+                    }
+                } else {
+                    $response_data = array(
+                        'api_status' => 422,
+                        'error_code' => 'job_answers_invalid',
+                        'message' => 'Please answer every job question.'
+                    );
+                }
+            } else {
+                $response_data = !empty($job['apply'])
+                    ? array(
+                        'api_status' => 409,
+                        'error_code' => 'job_already_applied',
+                        'message' => 'You applied to this job before.'
+                    )
+                    : array(
+                        'api_status' => 422,
+                        'error_code' => 'job_application_invalid',
+                        'message' => 'Please check your application details.'
+                    );
+            }
+        } else {
+            $response_data = array(
+                'api_status' => 422,
+                'error_code' => 'job_id_required',
+                'message' => 'job_id can not be empty'
+            );
+        }
+    }
+    if ($_POST['type'] == 'search') {
+    	$offset = (!empty($_POST['offset']) && is_numeric($_POST['offset']) && $_POST['offset'] > 0 ? Wo_Secure($_POST['offset']) : 0);
+        $limit = (!empty($_POST['limit']) && is_numeric($_POST['limit']) && $_POST['limit'] > 0 && $_POST['limit'] <= 50 ? Wo_Secure($_POST['limit']) : 20);
+        $array = array(
+            'limit' => $limit
+        );
+        if (!empty($_POST['c_id'])) {
+            $array['c_id'] = Wo_Secure($_POST['c_id']);
+        }
+        if (!empty($_POST['keyword'])) {
+            $array['keyword'] = $_POST['keyword'];
+        }
+        if (!empty($_POST['length']) && is_numeric($_POST['length']) && (float) $_POST['length'] > 0) {
+            $array['length'] = min(300, max(1, round((float) $_POST['length'])));
+        }
+        if (
+            isset($_POST['latitude'], $_POST['longitude'])
+            && is_numeric($_POST['latitude'])
+            && is_numeric($_POST['longitude'])
+            && (float) $_POST['latitude'] >= -90
+            && (float) $_POST['latitude'] <= 90
+            && (float) $_POST['longitude'] >= -180
+            && (float) $_POST['longitude'] <= 180
+        ) {
+            $array['latitude'] = (float) $_POST['latitude'];
+            $array['longitude'] = (float) $_POST['longitude'];
+        }
+        if (!empty($_POST['job_type'])) {
+            $array['type'] = $_POST['job_type'];
+        }
+        if (!empty($offset)) {
+            $array['after_id'] = $offset;
+        }
+        $result = Wo_GetAllJobs($array);
+        foreach ($result as $key => $value) {
+        	$result[$key]['image'] = Wo_GetMedia($value['image']);
+        	$post = $db->where('job_id',$value['id'])->getOne(T_POSTS,array('id'));
+        	if (!empty($post)) {
+        		$result[$key]['post_id'] = $post->id;
+        	}
+        }
+        $response_data = array(
+                                    'api_status' => 200,
+                                    'data' => $result
+                                );
+    }
+
+    if ($_POST['type'] == 'detail') {
+        if (!empty($_POST['job_id']) && is_numeric($_POST['job_id']) && $_POST['job_id'] > 0) {
+            $job = Wo_GetJobById(Wo_Secure($_POST['job_id']));
+            if (!empty($job)) {
+                $post = $db->where('job_id', $job['id'])->getOne(T_POSTS, array('id'));
+                if (!empty($post)) {
+                    $job['post_id'] = $post->id;
+                }
+                $job['image'] = Wo_GetMedia($job['image']);
+                $response_data = array(
+                    'api_status' => 200,
+                    'data' => $job
+                );
+            }
+            else {
+                $error_code = 9;
+                $error_message = 'job not found';
+            }
+        }
+        else {
+            $error_code = 8;
+            $error_message = 'job_id can not be empty';
+        }
+    }
+
+    if ($_POST['type'] == 'get_apply') {
+        if (!empty($_POST['job_id']) && is_numeric($_POST['job_id']) && $_POST['job_id'] > 0) {
+            $offset = (
+                !empty($_POST['offset'])
+                && is_numeric($_POST['offset'])
+                && $_POST['offset'] > 0
+            ) ? Wo_Secure($_POST['offset']) : 0;
+            $limit = (
+                !empty($_POST['limit'])
+                && is_numeric($_POST['limit'])
+                && $_POST['limit'] > 0
+                && $_POST['limit'] <= 50
+            ) ? Wo_Secure($_POST['limit']) : 20;
+            $job_id = Wo_Secure($_POST['job_id']);
+            $job = Wo_GetJobById($job_id);
+
+            if (empty($job)) {
+                $response_data = array(
+                    'api_status' => 404,
+                    'error_code' => 'job_not_found',
+                    'message' => 'Job not found.'
+                );
+            } elseif (!VNSEEA_CanManageJobApplications($job, $wo['user']['id'])) {
+                $response_data = array(
+                    'api_status' => 403,
+                    'error_code' => 'job_applicants_forbidden',
+                    'message' => 'You cannot view these applicants.'
+                );
+            } else {
+                $job_apply = Wo_GetApplyJob(array(
+                    'job_id' => $job_id,
+                    'offset' => $offset,
+                    'limit' => $limit
+                ));
+                foreach ($job_apply as $key => $value) {
+                    foreach ($non_allowed as $field) {
+                        unset($job_apply[$key]['user_data'][$field]);
+                    }
+                }
+                $response_data = array(
+                    'api_status' => 200,
+                    'data' => $job_apply
+                );
+            }
+        } else {
+            $response_data = array(
+                'api_status' => 422,
+                'error_code' => 'job_id_required',
+                'message' => 'job_id can not be empty'
+            );
+        }
+    }
+    if ($_POST['type'] == 'get') {
+    	if (!empty($_POST['page_id']) && is_numeric($_POST['page_id']) && $_POST['page_id'] > 0) {
+    		$page_id = Wo_Secure($_POST['page_id']);
+
+
+    		
+
+    		$offset = (!empty($_POST['offset']) && is_numeric($_POST['offset']) && $_POST['offset'] > 0 ? Wo_Secure($_POST['offset']) : 0);
+	        $limit = (!empty($_POST['limit']) && is_numeric($_POST['limit']) && $_POST['limit'] > 0 && $_POST['limit'] <= 50 ? Wo_Secure($_POST['limit']) : 20);
+
+	        $page_jobs = Wo_GetPosts(array('filter_by' => 'job', 'page_id' => $page_id,'limit' => $limit ,'after_post_id' => $offset));
+	        
+	        foreach ($page_jobs as $key => $value) {
+	        	foreach ($non_allowed as $key4 => $value4) {
+                  unset($page_jobs[$key]['user_data'][$value4]);
+                }
+                $page_jobs[$key]['job']['image'] = Wo_GetMedia($page_jobs[$key]['job']['image']);
+	        }
+
+	        $response_data = array(
+                                    'api_status' => 200,
+                                    'data' => $page_jobs
+                                );
+    	}
+    	else{
+	    	$error_code    = 9;
+		    $error_message = 'page_id can not be empty';
+	    }
+    }
+
+
+}
+else{
+    $error_code    = 4;
+    $error_message = 'type can not be empty';
+}

@@ -1,0 +1,17 @@
+# English description: Defines crawler rules and sitemap discovery for the VNSEEA v2 production site.
+User-agent: *
+Disallow: /assets
+Disallow: /cache
+Disallow: /sources
+Disallow: /api
+Disallow: /script_backups
+Disallow: /updates
+Disallow: /install
+Disallow: /admincp
+Disallow: /admin-panel
+Disallow: /ajax_loading.php
+Disallow: /api.php
+Disallow: /xml
+Disallow: /system_status.php
+Disallow: /nodejs
+Sitemap: https://v2.vnseea.vn/sitemap-index.xml

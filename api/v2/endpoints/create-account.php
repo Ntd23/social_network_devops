@@ -1,0 +1,273 @@
+<?php
+// English description: Creates a backend user account for API clients while preserving PHP register behavior.
+// +------------------------------------------------------------------------+
+// | @author Deen Doughouz (DoughouzForest)
+// | @author_url 1: http://www.hisotechgroup.com
+// | @author_url 2: http://codecanyon.net/user/doughouzforest
+// | @author_email: wowondersocial@gmail.com   
+// +------------------------------------------------------------------------+
+// | WoWonder - The Ultimate Social Networking Platform
+// | Copyright (c) 2018 WoWonder. All rights reserved.
+// +------------------------------------------------------------------------+
+$response_data   = array(
+    'api_status' => 400
+);
+$required_fields = array(
+    'password',
+    'confirm_password'
+);
+
+function VNSEEA_GenerateNumericUuidUsername()
+{
+    do {
+        $username = (string) random_int(10000000, 99999999);
+        for ($index = 0; $index < 3; $index++) {
+            $username .= str_pad((string) random_int(0, 99999999), 8, '0', STR_PAD_LEFT);
+        }
+    } while (in_array(true, Wo_IsNameExist($username, 0)));
+
+    return $username;
+}
+
+$birthday       = '';
+$birthday_input = isset($_POST['birthday']) ? trim((string) $_POST['birthday']) : '';
+if ($birthday_input !== '') {
+    if (!preg_match('/^(\d{4})-(\d{2})-(\d{2})$/', $birthday_input, $birthday_parts)) {
+        $error_code    = 13;
+        $error_message = 'Birthday must use YYYY-MM-DD format';
+    } else {
+        $birthday_year  = (int) $birthday_parts[1];
+        $birthday_month = (int) $birthday_parts[2];
+        $birthday_day   = (int) $birthday_parts[3];
+        if ($birthday_year < 1900 || $birthday_year > 3000 || !checkdate($birthday_month, $birthday_day, $birthday_year)) {
+            $error_code    = 13;
+            $error_message = 'Birthday is invalid';
+        } else {
+            $birthday = $birthday_input;
+        }
+    }
+}
+foreach ($required_fields as $key => $value) {
+    if (empty($_POST[$value]) && empty($error_code)) {
+        $error_code    = 3;
+        $error_message = $value . ' (POST) is missing';
+    }
+}
+
+if (empty($error_code)) {
+    $email = isset($_POST['email']) ? trim((string) $_POST['email']) : '';
+    $phone_number = isset($_POST['phone_num'])
+        ? preg_replace('/\D+/', '', (string) $_POST['phone_num'])
+        : '';
+    $is_phone_registration = ($email === '' && $phone_number !== '');
+
+    if ($email === '' && $phone_number === '') {
+        $error_code    = 3;
+        $error_message = 'email or phone_num (POST) is missing';
+    } elseif ($phone_number !== '' && (strlen($phone_number) < 8 || strlen($phone_number) > 20)) {
+        $error_code    = 14;
+        $error_message = 'Phone number is invalid';
+    } elseif ($phone_number !== '' && Wo_PhoneExists($phone_number) === true) {
+        $error_code    = 15;
+        $error_message = 'Phone number is already taken';
+    }
+}
+
+if (empty($error_code)) {
+    // Never trust a client-supplied username; every account receives a numeric UUID.
+    $username          = VNSEEA_GenerateNumericUuidUsername();
+    $_POST['username'] = $username;
+    $password         = $_POST['password'];
+    $confirm_password = $_POST['confirm_password'];
+    if ($email !== '' && Wo_EmailExists($email) === true) {
+        $error_code    = 7;
+        $error_message = 'E-mail is already taken';
+    } else if ($email !== '' && !filter_var($email, FILTER_VALIDATE_EMAIL)) {
+        $error_code    = 8;
+        $error_message = 'E-mail is invalid';
+    } else if (strlen($password) < 6) {
+        $error_code    = 9;
+        $error_message = 'Password is too short';
+    } else if ($password != $confirm_password) {
+        $error_code    = 10;
+        $error_message = 'Passwords don\'t match';
+    }
+    if (empty($error_code)) {
+        $activate  = ($wo['config']['emailValidation'] == '1') ? 0 : 1;
+        //$device_id = (!empty($_POST['device_id'])) ? $_POST['device_id'] : '';
+        $gender = 'male';
+        if (in_array($_POST['gender'], array_keys($wo['genders']))) {
+            $gender = $_POST['gender'];
+        }
+        $activation_code = (string) random_int(100000, 999999);
+        $code = md5($activation_code);
+        $account_data = array(
+            'username' => Wo_Secure($username, 0),
+            'password' => $password,
+            'email_code' => $code,
+            'src' => 'Phone',
+            'timezone' => 'UTC',
+            'gender' => Wo_Secure($gender),
+            'lastseen' => time(),
+            'active' => Wo_Secure($activate)
+        );
+        if ($email !== '') {
+            $account_data['email'] = Wo_Secure($email, 0);
+        }
+        if ($phone_number !== '') {
+            $account_data['phone_number'] = Wo_Secure($phone_number, 0);
+            $_POST['phone_num'] = $phone_number;
+        }
+        if ($activate == 0 && !$is_phone_registration && $wo['config']['sms_or_email'] == 'mail') {
+            // Keep the email OTP available for exact comparison and stable resends.
+            $account_data['sms_code'] = $activation_code;
+        }
+        if ($birthday !== '') {
+            $account_data['birthday'] = Wo_Secure($birthday, 0);
+        }
+        if (!empty($_POST['android_m_device_id'])) {
+            $account_data['android_m_device_id']  = Wo_Secure($_POST['android_m_device_id']);
+        }
+        if (!empty($_POST['ios_m_device_id'])) {
+            $account_data['ios_m_device_id']  = Wo_Secure($_POST['ios_m_device_id']);
+        }
+        if (!empty($_POST['android_n_device_id'])) {
+            $account_data['android_n_device_id']  = Wo_Secure($_POST['android_n_device_id']);
+        }
+        if (!empty($_POST['ios_n_device_id'])) {
+            $account_data['ios_n_device_id']  = Wo_Secure($_POST['ios_n_device_id']);
+        }
+        if ($gender == 'female') {
+            $account_data['avatar'] = 'upload/photos/f-avatar.jpg';
+        }
+        if (!empty($_POST['ref'])) {
+            $get_ip = get_ip_address();
+            if (!empty($get_ip)) {
+                $_POST['ref'] = Wo_Secure($_POST['ref']);
+                $ref_user_id = Wo_UserIdFromUsername($_POST['ref']);
+                $user_date = Wo_UserData($ref_user_id);
+                if (!empty($user_date)) {
+                    if (ip_in_range($user_date['ip_address'], '/24') === false && $user_date['ip_address'] != $get_ip) {
+                        $_SESSION['ref'] = $user_date['username'];
+                        if (!empty($_SESSION['ref']) && $wo['config']['affiliate_type'] == 0) {
+                            $ref_user_id = Wo_UserIdFromUsername($_SESSION['ref']);
+                            if (!empty($ref_user_id) && is_numeric($ref_user_id)) {
+                                $account_data['referrer'] = Wo_Secure($ref_user_id);
+                                $account_data['src']      = Wo_Secure('Referrer');
+                                if ($wo['config']['affiliate_level'] < 2) {
+                                    $update_balance      = Wo_UpdateBalance($ref_user_id, $wo['config']['amount_ref']);
+                                }
+                                unset($_SESSION['ref']);
+                            }
+                        }
+                        elseif (!empty($_SESSION['ref']) && $wo['config']['affiliate_type'] == 1) {
+                            $ref_user_id = Wo_UserIdFromUsername($_SESSION['ref']);
+                            if (!empty($ref_user_id) && is_numeric($ref_user_id)) {
+                                $account_data['ref_user_id']      = Wo_Secure($ref_user_id);
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        if (!empty($_POST['first_name'])) {
+            $account_data['first_name'] = Wo_Secure($_POST['first_name']);
+        }
+        if (!empty($_POST['last_name'])) {
+            $account_data['last_name'] = Wo_Secure($_POST['last_name']);
+        }
+
+        $register = Wo_RegisterUser($account_data, false, array(
+            'signup_points_bonus' => 500000,
+        ));
+        if ($register === true) {
+            if (!empty($account_data['referrer']) && is_numeric($wo['config']['affiliate_level']) && $wo['config']['affiliate_level'] > 1) {
+                $user_id = Wo_UserIdFromUsername($username);
+                AddNewRef($account_data['referrer'],$user_id,$wo['config']['amount_ref']);
+            }
+            if (!empty($wo['config']['auto_friend_users'])) {
+                $autoFollow = Wo_AutoFollow(Wo_UserIdFromUsername($_POST['username']));
+            }
+            if (!empty($wo['config']['auto_page_like'])) {
+                Wo_AutoPageLike(Wo_UserIdFromUsername($_POST['username']));
+            }
+            if (!empty($wo['config']['auto_group_join'])) {
+                Wo_AutoGroupJoin(Wo_UserIdFromUsername($_POST['username']));
+            }
+            
+            if ($activate == 1) {
+                $access_token        = sha1(rand(111111111, 999999999)) . md5(microtime()) . rand(11111111, 99999999) . md5(rand(5555, 9999));
+                $time                = time();
+                $user_id             = Wo_UserIdFromUsername($username);
+                $device_type = 'phone';
+                if (!empty($_POST['device_type']) && in_array($_POST['device_type'], array('phone','windows'))) {
+                    $device_type = Wo_Secure($_POST['device_type']);
+                }
+                $create_access_token = mysqli_query($sqlConnect, "INSERT INTO " . T_APP_SESSIONS . " (`user_id`, `session_id`, `platform`, `time`) VALUES ('{$user_id}', '{$access_token}', '{$device_type}', '{$time}')");
+                if ($create_access_token) {
+                    $response_data = array(
+                        'api_status' => 200,
+                        'access_token' => $access_token,
+                        'user_id' => $user_id,
+                        'user_platform' => $device_type,
+                    );
+                }
+            } elseif (!$is_phone_registration && $wo['config']['sms_or_email'] == 'mail') {
+                $user_id             = Wo_UserIdFromUsername($username);
+                $wo['user']        = $_POST;
+                $wo['code']        = $activation_code;
+                $body              = Wo_LoadPage('emails/activate_code');
+                $send_message_data = array(
+                    'from_email' => $wo['config']['siteEmail'],
+                    'from_name' => $wo['config']['siteName'],
+                    'to_email' => $email,
+                    'to_name' => $username,
+                    'subject' => $wo['lang']['account_activation'],
+                    'charSet' => 'utf-8',
+                    'message_body' => $body,
+                    'is_html' => true
+                );
+                $send              = Wo_SendMessage($send_message_data);
+                if ($send) {
+                    $response_data = array(
+                        'api_status' => 220,
+                        'message' => 'Registration successful! We have sent you an email, Please check your inbox/spam to verify your email.',
+                        'user_id' => $user_id
+                    );
+                } else {
+                    $error_code    = 11;
+                    $error_message = 'Error found while sending the verification email, please try again later.';
+                }
+            }
+            elseif (($is_phone_registration || $wo['config']['sms_or_email'] == 'sms') && !empty($_POST['phone_num'])) {
+                $random_activation = Wo_Secure(rand(11111, 99999));
+                $message           = "Your confirmation code is: {$random_activation}";
+
+                if (Wo_SendSMSMessage($_POST['phone_num'], $message) === true) {
+                    $user_id             = Wo_UserIdFromUsername($username);
+                    $query             = mysqli_query($sqlConnect, "UPDATE " . T_USERS . " SET `sms_code` = '{$random_activation}' WHERE `user_id` = {$user_id}");
+                    $response_data = array(
+                        'api_status' => 220,
+                        'message' => 'Registration successful! We have sent you an sms, Please check your phone to verify your account.',
+                        'user_id' => $user_id
+                    );
+                    cache($user_id, 'users', 'delete');
+                } else {
+                    $error_code    = 11;
+                    $error_message = 'Error found while sending the verification sms, please try again later.';
+                }
+            }
+            elseif ($wo['config']['sms_or_email'] == 'sms' && empty($_POST['phone_num'])) {
+                $error_code    = 12;
+                $error_message = 'phone_num can not be empty.';
+            }
+            if (!empty($response_data)) {
+                $response_data['membership'] = false;
+                if ($wo['config']['membership_system'] == 1) {
+                    $response_data['membership'] = true;
+                }
+            }
+        }
+    }
+}

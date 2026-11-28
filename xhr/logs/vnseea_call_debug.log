@@ -1,0 +1,830 @@
+2026-07-08T04:16:51+00:00 [vnseea_call_debug] type=live_create user_id=1 role=host status=200 post_id=4155 stream_name=rn_live_1_1783484210630 room_name=wowonder_live_rn_live_1_1783484210630 ws_url=wss://livekit.hisotechgroup.vn started_at=1783484211
+2026-07-08T04:17:20+00:00 [vnseea_call_debug] type=live_join user_id=5 role=viewer status=200 post_id=4155 stream_name=rn_live_1_1783484210630 room_name=wowonder_live_rn_live_1_1783484210630 ws_url=wss://livekit.hisotechgroup.vn stream_state=live heartbeat_age=0
+2026-07-08T04:19:00+00:00 [vnseea_call_debug] type=check user_id=1 call_id=235 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-08T04:19:00+00:00 [vnseea_call_debug] type=check user_id=1 call_id=235 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-08T04:19:01+00:00 [vnseea_call_debug] type=check user_id=1 call_id=235 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-08T04:19:01+00:00 [vnseea_call_debug] type=check user_id=1 call_id=235 call_type=video status=answered active=1 started_at=1783484341 started_at_ms=1783484341000 elapsed=0 elapsed_ms=812
+2026-07-08T04:19:01+00:00 [vnseea_call_debug] type=payload user_id=1 call_id=235 call_type=video raw_room_name=e87a307190caad2f5a65a3f19839472ad281d6c4 livekit_room=wowonder60af68fa6a36bb50349669b1cbdff00f token_room=wowonder60af68fa6a36bb50349669b1cbdff00f status=answered active=1 started_at=1783484341 started_at_ms=1783484341000 elapsed=0 elapsed_ms=977 ws_url=wss://livekit.hisotechgroup.vn
+2026-07-08T04:19:02+00:00 [vnseea_call_debug] type=check user_id=1 call_id=235 call_type=video status=answered active=1 started_at=1783484341 started_at_ms=1783484341000 elapsed=1 elapsed_ms=1357
+2026-07-08T04:19:04+00:00 [vnseea_call_debug] type=check user_id=1 call_id=235 call_type=video status=answered active=1 started_at=1783484341 started_at_ms=1783484341000 elapsed=3 elapsed_ms=3091
+2026-07-08T04:19:06+00:00 [vnseea_call_debug] type=check user_id=1 call_id=235 call_type=video status=ended active=0 started_at=1783484341 started_at_ms=1783484341000 elapsed=5 elapsed_ms=5431
+2026-07-08T04:19:23+00:00 [vnseea_call_debug] type=close_voip_push call_id=235 call_type=video status=declined actor_id=1694 recipient_id=1 sent=1
+2026-07-08T04:19:24+00:00 [vnseea_call_debug] type=close_voip_push call_id=235 call_type=video status=declined actor_id=1694 recipient_id=5 sent=1
+2026-07-10T08:56:52+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:56:52+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:56:52+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:56:53+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:56:54+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:56:54+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:56:54+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:56:55+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:56:56+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:56:56+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:56:56+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:56:57+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:56:58+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:56:58+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:56:58+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:56:59+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:00+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:00+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:00+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:01+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:02+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:02+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:02+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:03+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:04+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:04+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:04+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:05+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:05+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:07+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:07+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:07+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:08+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:08+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:08+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:09+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:09+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:10+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:10+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:11+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:11+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:12+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:12+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:13+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:13+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:14+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:14+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:15+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:15+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:16+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:17+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:17+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:18+00:00 [vnseea_call_debug] type=close_voip_push call_id=1399 call_type=audio status=cancelled actor_id=5 recipient_id=1 sent=1
+2026-07-10T08:57:18+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1399 call_type=audio status=cancelled active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:54+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1400 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:55+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1400 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:55+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1400 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:56+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1400 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:56+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1400 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:57+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1400 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:58+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1400 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:58+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1400 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:59+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1400 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:57:59+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1400 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:00+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1400 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:00+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1400 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:01+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1400 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:01+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1400 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:02+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1400 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:02+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1400 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:03+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1400 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:03+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1400 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:04+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1400 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:04+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1400 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:05+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1400 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:05+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1400 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:06+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1400 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:07+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1400 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:07+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1400 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:08+00:00 [vnseea_call_debug] type=close_voip_push call_id=1400 call_type=audio status=cancelled actor_id=5 recipient_id=1 sent=1
+2026-07-10T08:58:08+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1400 call_type=audio status=cancelled active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:13+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1401 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:13+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1401 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:14+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1401 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:14+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1401 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:15+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1401 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:15+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1401 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:16+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1401 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:16+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1401 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:17+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1401 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:17+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1401 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:17+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1401 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:18+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1401 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:19+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1401 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:19+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1401 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:19+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1401 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:20+00:00 [vnseea_call_debug] type=close_voip_push call_id=1401 call_type=audio status=cancelled actor_id=5 recipient_id=1 sent=1
+2026-07-10T08:58:28+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:28+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:29+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:29+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:30+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:31+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:31+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:32+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:33+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:33+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:33+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:34+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:35+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:35+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:35+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:36+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:37+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:37+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:37+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:38+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:39+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:39+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:39+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:40+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:41+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:41+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:42+00:00 [vnseea_call_debug] type=answer call_id=1402 call_type=audio actor_id=1 affected_rows=1 already_answered=1 status=answered active=1 started_at=1783673922 started_at_ms=1783673922000 elapsed=0 elapsed_ms=211
+2026-07-10T08:58:42+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=answered active=1 started_at=1783673922 started_at_ms=1783673922000 elapsed=0 elapsed_ms=494
+2026-07-10T08:58:42+00:00 [vnseea_call_debug] type=payload user_id=5 call_id=1402 call_type=audio raw_room_name=18ed4f1d10de9c3b7b134664994c6ad361d2787e livekit_room=wowonderecf78a78baa0522bd402606a3ed64674 token_room=wowonderecf78a78baa0522bd402606a3ed64674 status=answered active=1 started_at=1783673922 started_at_ms=1783673922000 elapsed=0 elapsed_ms=587 ws_url=wss://livekit.hisotechgroup.vn
+2026-07-10T08:58:44+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=answered active=1 started_at=1783673922 started_at_ms=1783673922000 elapsed=2 elapsed_ms=2101
+2026-07-10T08:58:45+00:00 [vnseea_call_debug] type=payload user_id=1 call_id=1402 call_type=audio raw_room_name=18ed4f1d10de9c3b7b134664994c6ad361d2787e livekit_room=wowonderecf78a78baa0522bd402606a3ed64674 token_room=wowonderecf78a78baa0522bd402606a3ed64674 status=answered active=1 started_at=1783673922 started_at_ms=1783673922000 elapsed=3 elapsed_ms=3085 ws_url=wss://livekit.hisotechgroup.vn
+2026-07-10T08:58:45+00:00 [vnseea_call_debug] type=check user_id=1 call_id=1402 call_type=audio status=answered active=1 started_at=1783673922 started_at_ms=1783673922000 elapsed=3 elapsed_ms=3111
+2026-07-10T08:58:45+00:00 [vnseea_call_debug] type=check user_id=1 call_id=1402 call_type=audio status=answered active=1 started_at=1783673922 started_at_ms=1783673922000 elapsed=3 elapsed_ms=3136
+2026-07-10T08:58:45+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=answered active=1 started_at=1783673922 started_at_ms=1783673922000 elapsed=3 elapsed_ms=3746
+2026-07-10T08:58:46+00:00 [vnseea_call_debug] type=check user_id=1 call_id=1402 call_type=audio status=answered active=1 started_at=1783673922 started_at_ms=1783673922000 elapsed=4 elapsed_ms=4929
+2026-07-10T08:58:47+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:49+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:51+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:53+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:55+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:57+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:57+00:00 [vnseea_call_debug] type=check user_id=1 call_id=1402 call_type=audio status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:59+00:00 [vnseea_call_debug] type=check user_id=1 call_id=1402 call_type=audio status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:58:59+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:01+00:00 [vnseea_call_debug] type=check user_id=1 call_id=1402 call_type=audio status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:01+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:03+00:00 [vnseea_call_debug] type=check user_id=1 call_id=1402 call_type=audio status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:03+00:00 [vnseea_call_debug] type=check user_id=5 call_id=1402 call_type=audio status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:05+00:00 [vnseea_call_debug] type=close_voip_push call_id=1402 call_type=audio status=ended actor_id=1 recipient_id=5 sent=1
+2026-07-10T08:59:09+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:09+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:10+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:10+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:11+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:11+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:12+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:12+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:13+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:13+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:14+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:14+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:15+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:15+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:16+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:16+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:17+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:17+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:18+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:18+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:19+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:19+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:20+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:20+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:21+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:21+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:21+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:22+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:23+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:23+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:24+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:24+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:25+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:25+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:25+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:26+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:27+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:27+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:27+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:28+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:29+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:29+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:29+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:30+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:31+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:31+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:31+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:32+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:33+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:33+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:33+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:34+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:35+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:35+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:35+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:36+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:37+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:37+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:37+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:38+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:39+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:39+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:39+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:40+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:41+00:00 [vnseea_call_debug] type=check user_id=5 call_id=236 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:41+00:00 [vnseea_call_debug] type=close_voip_push call_id=236 call_type=video status=cancelled actor_id=5 recipient_id=1 sent=1
+2026-07-10T08:59:50+00:00 [vnseea_call_debug] type=check user_id=5 call_id=237 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:50+00:00 [vnseea_call_debug] type=check user_id=5 call_id=237 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:51+00:00 [vnseea_call_debug] type=check user_id=5 call_id=237 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:51+00:00 [vnseea_call_debug] type=check user_id=5 call_id=237 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:51+00:00 [vnseea_call_debug] type=check user_id=5 call_id=237 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:52+00:00 [vnseea_call_debug] type=check user_id=5 call_id=237 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:53+00:00 [vnseea_call_debug] type=check user_id=5 call_id=237 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:53+00:00 [vnseea_call_debug] type=check user_id=5 call_id=237 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:53+00:00 [vnseea_call_debug] type=check user_id=5 call_id=237 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:54+00:00 [vnseea_call_debug] type=check user_id=5 call_id=237 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:54+00:00 [vnseea_call_debug] type=check user_id=5 call_id=237 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:55+00:00 [vnseea_call_debug] type=answer call_id=237 call_type=video actor_id=1 affected_rows=1 already_answered=1 status=answered active=1 started_at=1783673995 started_at_ms=1783673995000 elapsed=0 elapsed_ms=437
+2026-07-10T08:59:55+00:00 [vnseea_call_debug] type=payload user_id=1 call_id=237 call_type=video raw_room_name=d49e9a691410d462ffc1bc7f401871b26542db57 livekit_room=wowonderc5cf342395b0cde985893ac9bceb5386 token_room=wowonderc5cf342395b0cde985893ac9bceb5386 status=answered active=1 started_at=1783673995 started_at_ms=1783673995000 elapsed=0 elapsed_ms=524 ws_url=wss://livekit.hisotechgroup.vn
+2026-07-10T08:59:55+00:00 [vnseea_call_debug] type=payload user_id=5 call_id=237 call_type=video raw_room_name=d49e9a691410d462ffc1bc7f401871b26542db57 livekit_room=wowonderc5cf342395b0cde985893ac9bceb5386 token_room=wowonderc5cf342395b0cde985893ac9bceb5386 status=answered active=1 started_at=1783673995 started_at_ms=1783673995000 elapsed=0 elapsed_ms=581 ws_url=wss://livekit.hisotechgroup.vn
+2026-07-10T08:59:55+00:00 [vnseea_call_debug] type=check user_id=5 call_id=237 call_type=video status=answered active=1 started_at=1783673995 started_at_ms=1783673995000 elapsed=0 elapsed_ms=874
+2026-07-10T08:59:57+00:00 [vnseea_call_debug] type=check user_id=1 call_id=237 call_type=video status=answered active=1 started_at=1783673995 started_at_ms=1783673995000 elapsed=2 elapsed_ms=2262
+2026-07-10T08:59:57+00:00 [vnseea_call_debug] type=check user_id=5 call_id=237 call_type=video status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T08:59:59+00:00 [vnseea_call_debug] type=check user_id=5 call_id=237 call_type=video status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:00:01+00:00 [vnseea_call_debug] type=check user_id=5 call_id=237 call_type=video status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:00:03+00:00 [vnseea_call_debug] type=check user_id=1 call_id=237 call_type=video status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:00:03+00:00 [vnseea_call_debug] type=check user_id=5 call_id=237 call_type=video status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:00:04+00:00 [vnseea_call_debug] type=check user_id=1 call_id=237 call_type=video status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:00:05+00:00 [vnseea_call_debug] type=check user_id=5 call_id=237 call_type=video status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:00:05+00:00 [vnseea_call_debug] type=check user_id=1 call_id=237 call_type=video status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:00:07+00:00 [vnseea_call_debug] type=check user_id=1 call_id=237 call_type=video status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:00:07+00:00 [vnseea_call_debug] type=check user_id=5 call_id=237 call_type=video status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:00:09+00:00 [vnseea_call_debug] type=check user_id=5 call_id=237 call_type=video status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:00:09+00:00 [vnseea_call_debug] type=check user_id=1 call_id=237 call_type=video status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:00:11+00:00 [vnseea_call_debug] type=check user_id=1 call_id=237 call_type=video status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:00:12+00:00 [vnseea_call_debug] type=check user_id=5 call_id=237 call_type=video status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:00:13+00:00 [vnseea_call_debug] type=check user_id=1 call_id=237 call_type=video status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:00:14+00:00 [vnseea_call_debug] type=check user_id=5 call_id=237 call_type=video status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:00:15+00:00 [vnseea_call_debug] type=check user_id=1 call_id=237 call_type=video status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:00:16+00:00 [vnseea_call_debug] type=check user_id=5 call_id=237 call_type=video status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:00:17+00:00 [vnseea_call_debug] type=check user_id=1 call_id=237 call_type=video status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:00:17+00:00 [vnseea_call_debug] type=check user_id=5 call_id=237 call_type=video status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:00:19+00:00 [vnseea_call_debug] type=check user_id=1 call_id=237 call_type=video status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:00:19+00:00 [vnseea_call_debug] type=check user_id=5 call_id=237 call_type=video status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:00:21+00:00 [vnseea_call_debug] type=check user_id=5 call_id=237 call_type=video status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:00:21+00:00 [vnseea_call_debug] type=check user_id=1 call_id=237 call_type=video status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:00:24+00:00 [vnseea_call_debug] type=check user_id=1 call_id=237 call_type=video status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:00:24+00:00 [vnseea_call_debug] type=check user_id=5 call_id=237 call_type=video status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:00:25+00:00 [vnseea_call_debug] type=check user_id=1 call_id=237 call_type=video status=answered active=1 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:00:27+00:00 [vnseea_call_debug] type=close_voip_push call_id=237 call_type=video status=ended actor_id=5 recipient_id=1 sent=1
+2026-07-10T09:00:27+00:00 [vnseea_call_debug] type=check user_id=5 call_id=237 call_type=video status=ended active=0 started_at=0 started_at_ms=0 elapsed=1 elapsed_ms=1000
+2026-07-10T09:50:05+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1403 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:50:05+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1403 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:50:06+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1403 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:50:06+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1403 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:50:07+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1403 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:50:07+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1403 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:50:08+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1403 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:50:08+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1403 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:50:09+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1403 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T09:50:27+00:00 [vnseea_call_debug] type=answer call_id=1403 call_type=audio actor_id=1679 affected_rows=1 already_answered=1 status=answered active=1 started_at=1783677027 started_at_ms=1783677027000 elapsed=0 elapsed_ms=242
+2026-07-10T09:50:28+00:00 [vnseea_call_debug] type=payload user_id=1680 call_id=1403 call_type=audio raw_room_name=97f96e7731e3f24c5207dd194a6af2f4a74ebf8b livekit_room=wowonder53c15d4699927b01bd37858111538e5e token_room=wowonder53c15d4699927b01bd37858111538e5e status=answered active=1 started_at=1783677027 started_at_ms=1783677027000 elapsed=1 elapsed_ms=1147 ws_url=wss://livekit.hisotechgroup.vn
+2026-07-10T09:50:28+00:00 [vnseea_call_debug] type=payload user_id=1679 call_id=1403 call_type=audio raw_room_name=97f96e7731e3f24c5207dd194a6af2f4a74ebf8b livekit_room=wowonder53c15d4699927b01bd37858111538e5e token_room=wowonder53c15d4699927b01bd37858111538e5e status=answered active=1 started_at=1783677027 started_at_ms=1783677027000 elapsed=1 elapsed_ms=1234 ws_url=wss://livekit.hisotechgroup.vn
+2026-07-10T09:50:28+00:00 [vnseea_call_debug] type=check user_id=1679 call_id=1403 call_type=audio status=answered active=1 started_at=1783677027 started_at_ms=1783677027000 elapsed=1 elapsed_ms=1322
+2026-07-10T09:50:30+00:00 [vnseea_call_debug] type=check user_id=1679 call_id=1403 call_type=audio status=answered active=1 started_at=1783677027 started_at_ms=1783677027000 elapsed=3 elapsed_ms=3970
+2026-07-10T09:50:32+00:00 [vnseea_call_debug] type=check user_id=1679 call_id=1403 call_type=audio status=answered active=1 started_at=1783677027 started_at_ms=1783677027000 elapsed=5 elapsed_ms=5816
+2026-07-10T09:50:34+00:00 [vnseea_call_debug] type=check user_id=1679 call_id=1403 call_type=audio status=answered active=1 started_at=1783677027 started_at_ms=1783677027000 elapsed=7 elapsed_ms=7740
+2026-07-10T09:50:37+00:00 [vnseea_call_debug] type=check user_id=1679 call_id=1403 call_type=audio status=answered active=1 started_at=1783677027 started_at_ms=1783677027000 elapsed=10 elapsed_ms=10042
+2026-07-10T09:50:38+00:00 [vnseea_call_debug] type=check user_id=1679 call_id=1403 call_type=audio status=answered active=1 started_at=1783677027 started_at_ms=1783677027000 elapsed=11 elapsed_ms=11692
+2026-07-10T09:50:40+00:00 [vnseea_call_debug] type=close_voip_push call_id=1403 call_type=audio status=ended actor_id=1679 recipient_id=1680 sent=0
+2026-07-10T10:32:36+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1404 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:32:36+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1404 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:32:36+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1404 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:32:37+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1404 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:32:37+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1404 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:32:38+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1404 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:32:38+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1404 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:32:39+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1404 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:32:40+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1404 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:32:40+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1404 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:32:40+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1404 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:32:42+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1404 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:32:42+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1404 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:32:43+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1404 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:32:43+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1404 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:32:44+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1404 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:32:44+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1404 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:33:26+00:00 [vnseea_call_debug] type=answer call_id=1404 call_type=audio actor_id=1679 affected_rows=1 already_answered=1 status=answered active=1 started_at=1783679606 started_at_ms=1783679606000 elapsed=0 elapsed_ms=167
+2026-07-10T10:33:26+00:00 [vnseea_call_debug] type=payload user_id=1679 call_id=1404 call_type=audio raw_room_name=7399ddf6f33899fc55afc70c58b9218783c5ccaa livekit_room=wowonder0c95bf5257421cda2938b0be74eab6e7 token_room=wowonder0c95bf5257421cda2938b0be74eab6e7 status=answered active=1 started_at=1783679606 started_at_ms=1783679606000 elapsed=0 elapsed_ms=551 ws_url=wss://livekit.hisotechgroup.vn
+2026-07-10T10:33:26+00:00 [vnseea_call_debug] type=check user_id=1679 call_id=1404 call_type=audio status=answered active=1 started_at=1783679606 started_at_ms=1783679606000 elapsed=0 elapsed_ms=970
+2026-07-10T10:33:28+00:00 [vnseea_call_debug] type=check user_id=1679 call_id=1404 call_type=audio status=answered active=1 started_at=1783679606 started_at_ms=1783679606000 elapsed=2 elapsed_ms=2854
+2026-07-10T10:33:31+00:00 [vnseea_call_debug] type=check user_id=1679 call_id=1404 call_type=audio status=answered active=1 started_at=1783679606 started_at_ms=1783679606000 elapsed=5 elapsed_ms=5316
+2026-07-10T10:33:33+00:00 [vnseea_call_debug] type=check user_id=1679 call_id=1404 call_type=audio status=answered active=1 started_at=1783679606 started_at_ms=1783679606000 elapsed=7 elapsed_ms=7481
+2026-07-10T10:33:35+00:00 [vnseea_call_debug] type=check user_id=1679 call_id=1404 call_type=audio status=answered active=1 started_at=1783679606 started_at_ms=1783679606000 elapsed=9 elapsed_ms=9317
+2026-07-10T10:33:37+00:00 [vnseea_call_debug] type=check user_id=1679 call_id=1404 call_type=audio status=answered active=1 started_at=1783679606 started_at_ms=1783679606000 elapsed=11 elapsed_ms=11329
+2026-07-10T10:33:39+00:00 [vnseea_call_debug] type=check user_id=1679 call_id=1404 call_type=audio status=answered active=1 started_at=1783679606 started_at_ms=1783679606000 elapsed=13 elapsed_ms=13328
+2026-07-10T10:33:41+00:00 [vnseea_call_debug] type=check user_id=1679 call_id=1404 call_type=audio status=answered active=1 started_at=1783679606 started_at_ms=1783679606000 elapsed=15 elapsed_ms=15335
+2026-07-10T10:33:43+00:00 [vnseea_call_debug] type=check user_id=1679 call_id=1404 call_type=audio status=answered active=1 started_at=1783679606 started_at_ms=1783679606000 elapsed=17 elapsed_ms=17359
+2026-07-10T10:33:45+00:00 [vnseea_call_debug] type=check user_id=1679 call_id=1404 call_type=audio status=answered active=1 started_at=1783679606 started_at_ms=1783679606000 elapsed=19 elapsed_ms=19354
+2026-07-10T10:33:47+00:00 [vnseea_call_debug] type=check user_id=1679 call_id=1404 call_type=audio status=answered active=1 started_at=1783679606 started_at_ms=1783679606000 elapsed=21 elapsed_ms=21354
+2026-07-10T10:33:49+00:00 [vnseea_call_debug] type=check user_id=1679 call_id=1404 call_type=audio status=answered active=1 started_at=1783679606 started_at_ms=1783679606000 elapsed=23 elapsed_ms=23362
+2026-07-10T10:33:51+00:00 [vnseea_call_debug] type=check user_id=1679 call_id=1404 call_type=audio status=answered active=1 started_at=1783679606 started_at_ms=1783679606000 elapsed=25 elapsed_ms=25374
+2026-07-10T10:33:53+00:00 [vnseea_call_debug] type=check user_id=1679 call_id=1404 call_type=audio status=answered active=1 started_at=1783679606 started_at_ms=1783679606000 elapsed=27 elapsed_ms=27389
+2026-07-10T10:33:55+00:00 [vnseea_call_debug] type=check user_id=1679 call_id=1404 call_type=audio status=answered active=1 started_at=1783679606 started_at_ms=1783679606000 elapsed=29 elapsed_ms=29445
+2026-07-10T10:33:57+00:00 [vnseea_call_debug] type=check user_id=1679 call_id=1404 call_type=audio status=answered active=1 started_at=1783679606 started_at_ms=1783679606000 elapsed=31 elapsed_ms=31383
+2026-07-10T10:33:59+00:00 [vnseea_call_debug] type=check user_id=1679 call_id=1404 call_type=audio status=answered active=1 started_at=1783679606 started_at_ms=1783679606000 elapsed=33 elapsed_ms=33379
+2026-07-10T10:33:59+00:00 [vnseea_call_debug] type=close_voip_push call_id=1404 call_type=audio status=ended actor_id=1679 recipient_id=1680 sent=0
+2026-07-10T10:43:34+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:34+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:34+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:35+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:36+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:36+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:36+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:37+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:38+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:38+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:38+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:40+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:40+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:40+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:40+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:41+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:42+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:42+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:42+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:43+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:44+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:44+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:44+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:45+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:46+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:46+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:46+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:47+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:48+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:48+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:48+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:49+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:50+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:50+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:50+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:51+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:51+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:52+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:52+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:53+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:53+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:54+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:54+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:55+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:55+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:56+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:56+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:57+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:57+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:58+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:58+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:59+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:43:59+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:00+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:00+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:01+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:01+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:02+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:02+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:03+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:03+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:04+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:04+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:05+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:05+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:06+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=1405 call_type=audio status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:06+00:00 [vnseea_call_debug] type=close_voip_push call_id=1405 call_type=audio status=cancelled actor_id=1680 recipient_id=1679 sent=0
+2026-07-10T10:44:09+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=238 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:10+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=238 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:10+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=238 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:11+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=238 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:11+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=238 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:12+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=238 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:12+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=238 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:13+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=238 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:13+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=238 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:15+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=238 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:15+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=238 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:16+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=238 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:17+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=238 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:17+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=238 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:17+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=238 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:17+00:00 [vnseea_call_debug] type=close_voip_push call_id=238 call_type=video status=cancelled actor_id=1680 recipient_id=1679 sent=0
+2026-07-10T10:44:20+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:20+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:21+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:22+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:22+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:23+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:23+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:24+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:24+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:25+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:25+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:26+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:26+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:27+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:27+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:28+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:28+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:29+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:29+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:30+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:30+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:31+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:31+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:32+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:32+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:33+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:33+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:34+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:34+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:35+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:35+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:36+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:36+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:37+00:00 [vnseea_call_debug] type=check user_id=1680 call_id=239 call_type=video status=calling active=0 started_at=0 started_at_ms=0 elapsed=0 elapsed_ms=0
+2026-07-10T10:44:37+00:00 [vnseea_call_debug] type=close_voip_push call_id=239 call_type=video status=cancelled actor_id=1680 recipient_id=1679 sent=0
+2026-07-15T07:34:52+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_e9e12286022dd69a room_name=wowonder_live_live_1_e9e12286022dd69a ws_url=wss://livekit.vnseea.vn
+2026-07-15T07:34:52+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_d86c0096f49c8eba room_name=wowonder_live_live_1_d86c0096f49c8eba ws_url=wss://livekit.vnseea.vn
+2026-07-16T09:27:00+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_a376217eb9d1759d room_name=wowonder_live_live_1_a376217eb9d1759d ws_url=wss://livekit.vnseea.vn
+2026-07-16T09:27:01+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_5ee8b2678d82687e room_name=wowonder_live_live_1_5ee8b2678d82687e ws_url=wss://livekit.vnseea.vn
+2026-07-16T09:32:45+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_ae489f56f37202e5 room_name=wowonder_live_live_1_ae489f56f37202e5 ws_url=wss://livekit.vnseea.vn
+2026-07-16T09:32:45+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_355ede373e0cfb72 room_name=wowonder_live_live_1_355ede373e0cfb72 ws_url=wss://livekit.vnseea.vn
+2026-07-16T09:33:36+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_8db3ebe55ef47bc0 room_name=wowonder_live_live_1_8db3ebe55ef47bc0 ws_url=wss://livekit.vnseea.vn
+2026-07-16T09:34:27+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_a17e6393e01a396d room_name=wowonder_live_live_1_a17e6393e01a396d ws_url=wss://livekit.vnseea.vn
+2026-07-16T09:34:45+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_3b0f6a631881795c room_name=wowonder_live_live_1_3b0f6a631881795c ws_url=wss://livekit.vnseea.vn
+2026-07-16T09:44:37+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_738811f670702052 room_name=wowonder_live_live_1_738811f670702052 ws_url=wss://livekit.vnseea.vn
+2026-07-16T09:46:21+00:00 [vnseea_call_debug] type=live_bootstrap user_id=5 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_5_4fc3566846ccfa48 room_name=wowonder_live_live_5_4fc3566846ccfa48 ws_url=wss://livekit.vnseea.vn
+2026-07-16T09:49:02+00:00 [vnseea_call_debug] type=live_bootstrap user_id=5 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_5_dcfa91888f3f2368 room_name=wowonder_live_live_5_dcfa91888f3f2368 ws_url=wss://livekit.vnseea.vn
+2026-07-16T09:49:16+00:00 [vnseea_call_debug] type=live_bootstrap user_id=5 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_5_f90d386f6fca7e35 room_name=wowonder_live_live_5_f90d386f6fca7e35 ws_url=wss://livekit.vnseea.vn
+2026-07-16T09:50:53+00:00 [vnseea_call_debug] type=live_bootstrap user_id=5 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_5_b57bbc6b31c8b243 room_name=wowonder_live_live_5_b57bbc6b31c8b243 ws_url=wss://livekit.vnseea.vn
+2026-07-16T09:51:01+00:00 [vnseea_call_debug] type=live_bootstrap user_id=5 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_5_3145768968a2e8f6 room_name=wowonder_live_live_5_3145768968a2e8f6 ws_url=wss://livekit.vnseea.vn
+2026-07-16T09:51:08+00:00 [vnseea_call_debug] type=live_bootstrap user_id=5 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_5_395d6eb7ca213a82 room_name=wowonder_live_live_5_395d6eb7ca213a82 ws_url=wss://livekit.vnseea.vn
+2026-07-16T09:51:15+00:00 [vnseea_call_debug] type=live_bootstrap user_id=5 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_5_abaaebdae7dd8208 room_name=wowonder_live_live_5_abaaebdae7dd8208 ws_url=wss://livekit.vnseea.vn
+2026-07-16T09:51:46+00:00 [vnseea_call_debug] type=live_bootstrap user_id=5 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_5_7d402deaf53e82e9 room_name=wowonder_live_live_5_7d402deaf53e82e9 ws_url=wss://livekit.vnseea.vn
+2026-07-16T09:51:52+00:00 [vnseea_call_debug] type=live_bootstrap user_id=5 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_5_96e84dd5bb55ad13 room_name=wowonder_live_live_5_96e84dd5bb55ad13 ws_url=wss://livekit.vnseea.vn
+2026-07-16T09:51:58+00:00 [vnseea_call_debug] type=live_bootstrap user_id=5 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_5_c8f84defc90708f5 room_name=wowonder_live_live_5_c8f84defc90708f5 ws_url=wss://livekit.vnseea.vn
+2026-07-16T09:53:01+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_68a1042bd6b01594 room_name=wowonder_live_live_1_68a1042bd6b01594 ws_url=wss://livekit.vnseea.vn
+2026-07-16T09:53:01+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_7e4bb130f7a4dc7c room_name=wowonder_live_live_1_7e4bb130f7a4dc7c ws_url=wss://livekit.vnseea.vn
+2026-07-16T09:54:34+00:00 [vnseea_call_debug] type=live_bootstrap user_id=5 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_5_0bd1eb349de9779a room_name=wowonder_live_live_5_0bd1eb349de9779a ws_url=wss://livekit.vnseea.vn
+2026-07-16T09:55:12+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_4047d88b96ec5b65 room_name=wowonder_live_live_1_4047d88b96ec5b65 ws_url=wss://livekit.vnseea.vn
+2026-07-16T09:55:12+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_0622f0cbd07d4fd9 room_name=wowonder_live_live_1_0622f0cbd07d4fd9 ws_url=wss://livekit.vnseea.vn
+2026-07-16T09:55:32+00:00 [vnseea_call_debug] type=live_bootstrap user_id=5 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_5_928ee83060b8e2d4 room_name=wowonder_live_live_5_928ee83060b8e2d4 ws_url=wss://livekit.vnseea.vn
+2026-07-16T09:56:40+00:00 [vnseea_call_debug] type=live_bootstrap user_id=5 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_5_3ca1e3a784291c4f room_name=wowonder_live_live_5_3ca1e3a784291c4f ws_url=wss://livekit.vnseea.vn
+2026-07-16T09:57:49+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_eb477d8a02b08797 room_name=wowonder_live_live_1_eb477d8a02b08797 ws_url=wss://livekit.vnseea.vn
+2026-07-16T09:58:04+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_438cb4491a6a63c6 room_name=wowonder_live_live_1_438cb4491a6a63c6 ws_url=wss://livekit.vnseea.vn
+2026-07-16T09:58:04+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_d8bf83cc71729430 room_name=wowonder_live_live_1_d8bf83cc71729430 ws_url=wss://livekit.vnseea.vn
+2026-07-17T08:50:37+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_0cfcd994673d61dd room_name=wowonder_live_live_1_0cfcd994673d61dd ws_url=wss://livekit.vnseea.vn
+2026-07-17T08:50:38+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_db865ae62902bcfd room_name=wowonder_live_live_1_db865ae62902bcfd ws_url=wss://livekit.vnseea.vn
+2026-07-22T08:36:47+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_f37bd6ff9fc3df57 room_name=wowonder_live_live_1_f37bd6ff9fc3df57 ws_url=wss://livekit.vnseea.vn
+2026-07-22T08:36:48+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_357e12421cec0963 room_name=wowonder_live_live_1_357e12421cec0963 ws_url=wss://livekit.vnseea.vn
+2026-07-22T08:37:04+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_504d95aee9b8e5f4 room_name=wowonder_live_live_1_504d95aee9b8e5f4 ws_url=wss://livekit.vnseea.vn
+2026-07-22T08:37:19+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=200 blocked_reason= post_id=3884 stream_name=live_1_504d95aee9b8e5f4 room_name=wowonder_live_live_1_504d95aee9b8e5f4 ws_url=wss://livekit.vnseea.vn privacy_value=0 privacy_type=string
+2026-07-22T08:43:41+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=200 blocked_reason= post_id=3885 stream_name=live_1_504d95aee9b8e5f4 room_name=wowonder_live_live_1_504d95aee9b8e5f4 ws_url=wss://livekit.vnseea.vn privacy_value=0 privacy_type=string
+2026-07-22T09:52:17+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_0e0f4abf731ba7c8 room_name=wowonder_live_live_1_0e0f4abf731ba7c8 ws_url=wss://livekit.vnseea.vn
+2026-07-22T09:52:17+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_63473d22c999b98e room_name=wowonder_live_live_1_63473d22c999b98e ws_url=wss://livekit.vnseea.vn
+2026-07-22T09:52:38+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_e28c89358fdbfcff room_name=wowonder_live_live_1_e28c89358fdbfcff ws_url=wss://livekit.vnseea.vn
+2026-07-22T09:52:41+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_8c8b533b1ec2b0c2 room_name=wowonder_live_live_1_8c8b533b1ec2b0c2 ws_url=wss://livekit.vnseea.vn
+2026-07-22T10:00:18+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_80f4b8af587306b9 room_name=wowonder_live_live_1_80f4b8af587306b9 ws_url=wss://livekit.vnseea.vn
+2026-07-22T10:00:22+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_2c3d1749690d3455 room_name=wowonder_live_live_1_2c3d1749690d3455 ws_url=wss://livekit.vnseea.vn
+2026-07-22T10:01:47+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_3ab0599211e9aecd room_name=wowonder_live_live_1_3ab0599211e9aecd ws_url=wss://livekit.vnseea.vn
+2026-07-22T10:09:23+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_119a36e1fd241830 room_name=wowonder_live_live_1_119a36e1fd241830 ws_url=wss://livekit.vnseea.vn
+2026-07-22T10:09:32+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_20aed65fe3368047 room_name=wowonder_live_live_1_20aed65fe3368047 ws_url=wss://livekit.vnseea.vn
+2026-07-22T10:14:42+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_1a53778b4c62928e room_name=wowonder_live_live_1_1a53778b4c62928e ws_url=wss://livekit.vnseea.vn
+2026-07-22T10:17:50+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_33b03c1eb6b40446 room_name=wowonder_live_live_1_33b03c1eb6b40446 ws_url=wss://livekit.vnseea.vn
+2026-07-22T10:20:01+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_3788df71c82a2690 room_name=wowonder_live_live_1_3788df71c82a2690 ws_url=wss://livekit.vnseea.vn
+2026-07-22T10:20:04+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=200 blocked_reason= post_id=4322 stream_name=live_1_3788df71c82a2690 room_name=wowonder_live_live_1_3788df71c82a2690 ws_url=wss://livekit.vnseea.vn privacy_value=0 privacy_type=string
+2026-07-22T10:20:43+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_16d3016fc79b154b room_name=wowonder_live_live_1_16d3016fc79b154b ws_url=wss://livekit.vnseea.vn
+2026-07-22T10:20:43+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_0f06d918896e036f room_name=wowonder_live_live_1_0f06d918896e036f ws_url=wss://livekit.vnseea.vn
+2026-07-22T10:31:10+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_9da3bf7c179f52d4 room_name=wowonder_live_live_1_9da3bf7c179f52d4 ws_url=wss://livekit.vnseea.vn
+2026-07-22T10:31:19+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_f54587420c8473c0 room_name=wowonder_live_live_1_f54587420c8473c0 ws_url=wss://livekit.vnseea.vn
+2026-07-22T10:32:29+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_00978e19f6208cc7 room_name=wowonder_live_live_1_00978e19f6208cc7 ws_url=wss://livekit.vnseea.vn
+2026-07-22T10:32:36+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_fc35cb1be7f6c8ce room_name=wowonder_live_live_1_fc35cb1be7f6c8ce ws_url=wss://livekit.vnseea.vn
+2026-07-22T10:34:14+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_5461224538068ff6 room_name=wowonder_live_live_1_5461224538068ff6 ws_url=wss://livekit.vnseea.vn
+2026-07-22T10:36:01+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=200 blocked_reason= post_id=4323 stream_name=live_1_5461224538068ff6 room_name=wowonder_live_live_1_5461224538068ff6 ws_url=wss://livekit.vnseea.vn privacy_value=0 privacy_type=string
+2026-07-22T10:39:00+00:00 [vnseea_call_debug] type=live_join user_id=1755 role=viewer status=200 post_id=4323 stream_name=live_1_5461224538068ff6 room_name=wowonder_live_live_1_5461224538068ff6 ws_url=wss://livekit.vnseea.vn stream_state=live heartbeat_age=1
+2026-07-22T10:48:52+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_a67f3b8cb00a595f room_name=wowonder_live_live_1_a67f3b8cb00a595f ws_url=wss://livekit.vnseea.vn
+2026-07-22T10:48:53+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_25207c11dfc010de room_name=wowonder_live_live_1_25207c11dfc010de ws_url=wss://livekit.vnseea.vn
+2026-07-22T10:49:02+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=200 blocked_reason= post_id=4324 stream_name=live_1_25207c11dfc010de room_name=wowonder_live_live_1_25207c11dfc010de ws_url=wss://livekit.vnseea.vn privacy_value=0 privacy_type=string
+2026-07-22T10:49:30+00:00 [vnseea_call_debug] type=live_join user_id=1755 role=viewer status=200 post_id=4324 stream_name=live_1_25207c11dfc010de room_name=wowonder_live_live_1_25207c11dfc010de ws_url=wss://livekit.vnseea.vn stream_state=live heartbeat_age=2
+2026-07-22T10:55:36+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_4021852636e07d9b room_name=wowonder_live_live_1_4021852636e07d9b ws_url=wss://livekit.vnseea.vn
+2026-07-22T10:57:01+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_a34003eab4baec7b room_name=wowonder_live_live_1_a34003eab4baec7b ws_url=wss://livekit.vnseea.vn
+2026-07-22T10:57:02+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_c33b7e6005a1a410 room_name=wowonder_live_live_1_c33b7e6005a1a410 ws_url=wss://livekit.vnseea.vn
+2026-07-22T10:58:21+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=200 blocked_reason= post_id=4325 stream_name=live_1_c33b7e6005a1a410 room_name=wowonder_live_live_1_c33b7e6005a1a410 ws_url=wss://livekit.vnseea.vn privacy_value=0 privacy_type=string
+2026-07-23T02:39:22+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_c556b4ac8c644441 room_name=wowonder_live_live_1_c556b4ac8c644441 ws_url=wss://livekit.vnseea.vn
+2026-07-23T02:39:22+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_0a95ed7604079a85 room_name=wowonder_live_live_1_0a95ed7604079a85 ws_url=wss://livekit.vnseea.vn
+2026-07-23T02:39:37+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_0e0ed86faa5b2739 room_name=wowonder_live_live_1_0e0ed86faa5b2739 ws_url=wss://livekit.vnseea.vn
+2026-07-23T02:39:39+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_310152072f6ee55f room_name=wowonder_live_live_1_310152072f6ee55f ws_url=wss://livekit.vnseea.vn
+2026-07-23T02:40:20+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=200 blocked_reason= post_id=4326 stream_name=live_1_310152072f6ee55f room_name=wowonder_live_live_1_310152072f6ee55f ws_url=wss://livekit.vnseea.vn privacy_value=0 privacy_type=string
+2026-07-23T02:42:07+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=200 post_id=4326 stream_name=live_1_310152072f6ee55f room_name=wowonder_live_live_1_310152072f6ee55f ws_url=wss://livekit.vnseea.vn stream_state=live heartbeat_age=4
+2026-07-23T02:42:47+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=200 post_id=4326 stream_name=live_1_310152072f6ee55f room_name=wowonder_live_live_1_310152072f6ee55f ws_url=wss://livekit.vnseea.vn stream_state=live heartbeat_age=0
+2026-07-23T02:45:37+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_cb2080075395ee87 room_name=wowonder_live_live_1_cb2080075395ee87 ws_url=wss://livekit.vnseea.vn
+2026-07-23T02:46:02+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_46a2a93f0a9fd8c2 room_name=wowonder_live_live_1_46a2a93f0a9fd8c2 ws_url=wss://livekit.vnseea.vn
+2026-07-23T02:46:26+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=200 blocked_reason= post_id=4327 stream_name=live_1_46a2a93f0a9fd8c2 room_name=wowonder_live_live_1_46a2a93f0a9fd8c2 ws_url=wss://livekit.vnseea.vn privacy_value=0 privacy_type=string
+2026-07-23T02:46:48+00:00 [vnseea_call_debug] type=live_join user_id=1755 role=viewer status=200 post_id=4327 stream_name=live_1_46a2a93f0a9fd8c2 room_name=wowonder_live_live_1_46a2a93f0a9fd8c2 ws_url=wss://livekit.vnseea.vn stream_state=live heartbeat_age=4
+2026-07-23T03:06:28+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_6bade6a40452670e room_name=wowonder_live_live_1_6bade6a40452670e ws_url=wss://livekit.vnseea.vn
+2026-07-23T03:06:29+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_ccf20f27277bdc78 room_name=wowonder_live_live_1_ccf20f27277bdc78 ws_url=wss://livekit.vnseea.vn
+2026-07-23T03:06:37+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=200 blocked_reason= post_id=4328 stream_name=live_1_ccf20f27277bdc78 room_name=wowonder_live_live_1_ccf20f27277bdc78 ws_url=wss://livekit.vnseea.vn privacy_value=0 privacy_type=string
+2026-07-23T03:07:14+00:00 [vnseea_call_debug] type=live_join user_id=1755 role=viewer status=200 post_id=4328 stream_name=live_1_ccf20f27277bdc78 room_name=wowonder_live_live_1_ccf20f27277bdc78 ws_url=wss://livekit.vnseea.vn stream_state=live heartbeat_age=2
+2026-07-23T03:09:24+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_59d4f080cdd18a88 room_name=wowonder_live_live_1_59d4f080cdd18a88 ws_url=wss://livekit.vnseea.vn
+2026-07-23T03:11:50+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=200 blocked_reason= post_id=4329 stream_name=live_1_59d4f080cdd18a88 room_name=wowonder_live_live_1_59d4f080cdd18a88 ws_url=wss://livekit.vnseea.vn privacy_value=0 privacy_type=string
+2026-07-23T03:20:39+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_f107517c1a860a7a room_name=wowonder_live_live_1_f107517c1a860a7a ws_url=wss://livekit.vnseea.vn
+2026-07-23T03:28:52+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_eba9e5b6876adb4c room_name=wowonder_live_live_1_eba9e5b6876adb4c ws_url=wss://livekit.vnseea.vn
+2026-07-23T04:26:29+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1755 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1755_d85347d638dbac9a room_name=wowonder_live_live_1755_d85347d638dbac9a ws_url=wss://livekit.vnseea.vn
+2026-07-23T04:26:30+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1755 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1755_d3045a10d3b452d7 room_name=wowonder_live_live_1755_d3045a10d3b452d7 ws_url=wss://livekit.vnseea.vn
+2026-07-23T04:26:48+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1755 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1755_427f7c88b70d9981 room_name=wowonder_live_live_1755_427f7c88b70d9981 ws_url=wss://livekit.vnseea.vn
+2026-07-23T04:27:10+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1755 role=host status=200 blocked_reason= post_id=4337 stream_name=live_1755_427f7c88b70d9981 room_name=wowonder_live_live_1755_427f7c88b70d9981 ws_url=wss://livekit.vnseea.vn privacy_value=0 privacy_type=string
+2026-07-23T04:27:36+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=200 post_id=4337 stream_name=live_1755_427f7c88b70d9981 room_name=wowonder_live_live_1755_427f7c88b70d9981 ws_url=wss://livekit.vnseea.vn stream_state=live heartbeat_age=0
+2026-07-23T04:28:48+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=200 post_id=4337 stream_name=live_1755_427f7c88b70d9981 room_name=wowonder_live_live_1755_427f7c88b70d9981 ws_url=wss://livekit.vnseea.vn stream_state=live heartbeat_age=0
+2026-07-23T04:36:56+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1755 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1755_6aa6998a2671abba room_name=wowonder_live_live_1755_6aa6998a2671abba ws_url=wss://livekit.vnseea.vn
+2026-07-23T04:36:57+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1755 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1755_21e1c9465fdcb48e room_name=wowonder_live_live_1755_21e1c9465fdcb48e ws_url=wss://livekit.vnseea.vn
+2026-07-23T04:37:02+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1755 role=host status=200 blocked_reason= post_id=4339 stream_name=live_1755_21e1c9465fdcb48e room_name=wowonder_live_live_1755_21e1c9465fdcb48e ws_url=wss://livekit.vnseea.vn privacy_value=0 privacy_type=string
+2026-07-23T04:48:22+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_631faea3b95abc60 room_name=wowonder_live_live_1_631faea3b95abc60 ws_url=wss://livekit.vnseea.vn
+2026-07-23T04:48:22+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_ad72c8dd84982831 room_name=wowonder_live_live_1_ad72c8dd84982831 ws_url=wss://livekit.vnseea.vn
+2026-07-23T04:48:30+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=200 blocked_reason= post_id=4340 stream_name=live_1_ad72c8dd84982831 room_name=wowonder_live_live_1_ad72c8dd84982831 ws_url=wss://livekit.vnseea.vn privacy_value=0 privacy_type=string
+2026-07-23T04:50:19+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_4e052fc79c69db0a room_name=wowonder_live_live_1_4e052fc79c69db0a ws_url=wss://livekit.vnseea.vn
+2026-07-24T03:21:04+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_a86256eed2b63122 room_name=wowonder_live_live_1_a86256eed2b63122 ws_url=wss://livekit.vnseea.vn
+2026-07-24T03:21:05+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_8275d49969174e5a room_name=wowonder_live_live_1_8275d49969174e5a ws_url=wss://livekit.vnseea.vn
+2026-07-24T03:30:29+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_3a258a359ac1c344 room_name=wowonder_live_live_1_3a258a359ac1c344 ws_url=wss://livekit.vnseea.vn
+2026-07-24T03:32:48+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_f74689a6be8efb92 room_name=wowonder_live_live_1_f74689a6be8efb92 ws_url=wss://livekit.vnseea.vn
+2026-07-24T03:37:42+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=200 blocked_reason= post_id=3888 stream_name=live_1_f74689a6be8efb92 room_name=wowonder_live_live_1_f74689a6be8efb92 ws_url=wss://livekit.vnseea.vn privacy_value=0 privacy_type=string
+2026-07-24T03:38:00+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_fcf2cf5b4035e59d room_name=wowonder_live_live_1_fcf2cf5b4035e59d ws_url=wss://livekit.vnseea.vn
+2026-07-24T03:38:06+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_3bf77c89c91b2fa9 room_name=wowonder_live_live_1_3bf77c89c91b2fa9 ws_url=wss://livekit.vnseea.vn
+2026-07-24T03:38:07+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_1a25ff38a39cbc09 room_name=wowonder_live_live_1_1a25ff38a39cbc09 ws_url=wss://livekit.vnseea.vn
+2026-07-27T07:36:07+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_e9a2e1bcdf68adda room_name=wowonder_live_live_1_e9a2e1bcdf68adda ws_url=wss://livekit.vnseea.vn
+2026-07-27T07:36:07+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_9db6d7fd5a244dd6 room_name=wowonder_live_live_1_9db6d7fd5a244dd6 ws_url=wss://livekit.vnseea.vn
+2026-07-27T07:36:21+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=200 blocked_reason= post_id=3890 stream_name=live_1_9db6d7fd5a244dd6 room_name=wowonder_live_live_1_9db6d7fd5a244dd6 ws_url=wss://livekit.vnseea.vn privacy_value=0 privacy_type=string
+2026-07-27T07:36:38+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=400 blocked_reason=live_already_running enabled=1 can_use_live=1 livekit_ready=1 active_live=1 stream_name= room_name= ws_url=
+2026-07-27T07:52:10+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_0b55611ff97e09bf room_name=wowonder_live_live_1_0b55611ff97e09bf ws_url=wss://livekit.vnseea.vn
+2026-07-27T07:52:10+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_dcae4a26e8dcfe3f room_name=wowonder_live_live_1_dcae4a26e8dcfe3f ws_url=wss://livekit.vnseea.vn
+2026-07-27T07:52:16+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=200 blocked_reason= post_id=3891 stream_name=live_1_dcae4a26e8dcfe3f room_name=wowonder_live_live_1_dcae4a26e8dcfe3f ws_url=wss://livekit.vnseea.vn privacy_value=0 privacy_type=string
+2026-07-27T07:52:35+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_0e2f8c7c4595b87e room_name=wowonder_live_live_1_0e2f8c7c4595b87e ws_url=wss://livekit.vnseea.vn
+2026-07-27T07:55:22+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_2397c71e6a47d791 room_name=wowonder_live_live_1_2397c71e6a47d791 ws_url=wss://livekit.vnseea.vn
+2026-07-27T07:55:22+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_bd09b7b96ec78e7e room_name=wowonder_live_live_1_bd09b7b96ec78e7e ws_url=wss://livekit.vnseea.vn
+2026-07-27T07:55:27+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=200 blocked_reason= post_id=3892 stream_name=live_1_bd09b7b96ec78e7e room_name=wowonder_live_live_1_bd09b7b96ec78e7e ws_url=wss://livekit.vnseea.vn privacy_value=0 privacy_type=string
+2026-07-27T07:55:46+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=200 blocked_reason= post_id=3893 stream_name=live_1_bd09b7b96ec78e7e room_name=wowonder_live_live_1_bd09b7b96ec78e7e ws_url=wss://livekit.vnseea.vn privacy_value=0 privacy_type=string
+2026-07-27T08:03:54+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_5c89a7d278daca83 room_name=wowonder_live_live_1_5c89a7d278daca83 ws_url=wss://livekit.vnseea.vn
+2026-07-27T08:03:55+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_e454667187b54017 room_name=wowonder_live_live_1_e454667187b54017 ws_url=wss://livekit.vnseea.vn
+2026-07-27T08:03:58+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=200 blocked_reason= post_id=3894 stream_name=live_1_e454667187b54017 room_name=wowonder_live_live_1_e454667187b54017 ws_url=wss://livekit.vnseea.vn privacy_value=0 privacy_type=string
+2026-07-27T08:04:02+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_ec45adec8f0a666b room_name=wowonder_live_live_1_ec45adec8f0a666b ws_url=wss://livekit.vnseea.vn
+2026-07-27T08:32:28+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_a36b1559ff2af935 room_name=wowonder_live_live_1_a36b1559ff2af935 ws_url=wss://livekit.vnseea.vn
+2026-07-27T08:32:29+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_04917bd2d4632466 room_name=wowonder_live_live_1_04917bd2d4632466 ws_url=wss://livekit.vnseea.vn
+2026-07-27T08:32:32+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=200 blocked_reason= post_id=3895 stream_name=live_1_04917bd2d4632466 room_name=wowonder_live_live_1_04917bd2d4632466 ws_url=wss://livekit.vnseea.vn privacy_value=0 privacy_type=string
+2026-07-27T08:32:57+00:00 [vnseea_call_debug] type=live_join user_id=5 role=viewer status=200 post_id=3895 stream_name=live_1_04917bd2d4632466 room_name=wowonder_live_live_1_04917bd2d4632466 ws_url=wss://livekit.vnseea.vn stream_state=live heartbeat_age=3
+2026-07-27T08:33:08+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_7364678215012088 room_name=wowonder_live_live_1_7364678215012088 ws_url=wss://livekit.vnseea.vn
+2026-07-29T10:45:16+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_d2f41cac3968db35 room_name=wowonder_live_live_1_d2f41cac3968db35 ws_url=wss://livekit.vnseea.vn
+2026-07-29T10:45:18+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_900a682659dd4aa9 room_name=wowonder_live_live_1_900a682659dd4aa9 ws_url=wss://livekit.vnseea.vn
+2026-07-31T08:03:30+00:00 [vnseea_call_debug] type=call_push_dispatch_v2 source=nuxt call_id=97 call_type=audio from_id=1 to_id=5 onesignal=unavailable voip=unavailable
+2026-07-31T08:03:31+00:00 [vnseea_call_debug] type=call_realtime_publish call_id=97 call_type=audio http_status=0 error=Failed to connect to 127.0.0.1 port 449 after 1008 ms: Timeout was reached response_present=0
+2026-07-30T08:09:54+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1755 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1755_e3ce83bec65fc463 room_name=wowonder_live_live_1755_e3ce83bec65fc463 ws_url=wss://livekit.vnseea.vn
+2026-07-30T08:09:55+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1755 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1755_0489fd26c53cf6b6 room_name=wowonder_live_live_1755_0489fd26c53cf6b6 ws_url=wss://livekit.vnseea.vn
+2026-07-30T08:10:10+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1755 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1755_7453bb6fe6df0383 room_name=wowonder_live_live_1755_7453bb6fe6df0383 ws_url=wss://livekit.vnseea.vn
+2026-07-30T08:10:31+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1755 role=host status=200 blocked_reason= post_id=4372 stream_name=live_1755_7453bb6fe6df0383 room_name=wowonder_live_live_1755_7453bb6fe6df0383 ws_url=wss://livekit.vnseea.vn privacy_value=0 privacy_type=string
+2026-07-30T08:10:50+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=200 post_id=4372 stream_name=live_1755_7453bb6fe6df0383 room_name=wowonder_live_live_1755_7453bb6fe6df0383 ws_url=wss://livekit.vnseea.vn stream_state=live heartbeat_age=3
+2026-07-30T08:12:08+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:12:11+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:12:13+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:12:15+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:12:17+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:12:19+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:12:20+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:12:22+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:12:25+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:12:26+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:12:28+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:12:30+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:12:32+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:12:34+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:12:36+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:12:38+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:12:41+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:12:42+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:12:45+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:12:48+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:12:50+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:12:52+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:12:54+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:12:56+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:12:58+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:13:01+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:13:03+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:13:06+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:13:09+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:13:12+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:13:14+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:13:16+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:13:18+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:13:20+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:13:22+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:13:24+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:13:26+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:13:28+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:13:31+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:13:33+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:13:35+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=200 post_id=4372 stream_name=live_1755_7453bb6fe6df0383 room_name=wowonder_live_live_1755_7453bb6fe6df0383 ws_url=wss://livekit.vnseea.vn stream_state=live heartbeat_age=4
+2026-07-30T08:13:59+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:13:59+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:14:00+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=200 post_id=4372 stream_name=live_1755_7453bb6fe6df0383 room_name=wowonder_live_live_1755_7453bb6fe6df0383 ws_url=wss://livekit.vnseea.vn stream_state=live heartbeat_age=1
+2026-07-30T08:14:02+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:14:06+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:14:08+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:14:09+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:14:11+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:14:12+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:14:14+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:14:15+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:14:17+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:14:17+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:14:19+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:14:20+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:14:22+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:14:23+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:14:25+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:14:25+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:14:27+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:14:28+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:14:30+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:14:31+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:14:33+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:14:33+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:14:35+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:14:35+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:14:37+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:14:37+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:14:39+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:14:39+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:14:41+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:14:42+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:14:43+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:14:44+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:14:45+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:14:46+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:14:48+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:14:48+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:14:50+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:27:30+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:27:30+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:27:33+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:27:33+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:27:35+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:27:36+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:27:37+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:27:38+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:27:40+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:27:40+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:27:42+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:27:43+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:27:44+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:27:45+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:27:46+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:27:47+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:27:48+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:27:49+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:27:50+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:27:51+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:27:52+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:27:53+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:27:54+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:27:55+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:27:56+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:27:57+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:27:58+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:27:59+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:28:00+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:28:01+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:28:02+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:28:03+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:28:04+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:28:05+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:28:06+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:28:07+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:28:08+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:28:09+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:28:10+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:28:11+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:28:12+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:28:13+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:28:14+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:28:15+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:28:16+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:28:17+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:28:18+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:28:19+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:28:20+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:28:21+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:28:22+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:28:23+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:28:24+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:28:25+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:28:26+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:28:27+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:28:28+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:28:29+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:28:30+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:28:31+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:28:32+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:28:33+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:28:35+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:28:36+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:28:37+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:28:38+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:28:39+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:28:40+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:28:41+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:28:42+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:28:43+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:28:44+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:28:45+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:28:46+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:28:47+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:28:48+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:28:49+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:28:50+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:28:51+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:28:52+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:28:53+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:28:54+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:28:55+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:28:56+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:28:57+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:28:58+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:28:59+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:29:00+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:29:01+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:29:02+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:29:03+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:29:04+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:29:05+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:29:06+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:29:07+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:29:08+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:29:09+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:29:10+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:29:11+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:29:12+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:29:13+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:29:14+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:29:15+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:29:16+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:29:20+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:29:21+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:29:24+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:29:24+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:29:31+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4374
+2026-07-30T08:29:31+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:29:39+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=404 blocked_reason=post_not_live post_id=4373
+2026-07-30T08:34:03+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1755 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1755_47d99416b1998dcd room_name=wowonder_live_live_1755_47d99416b1998dcd ws_url=wss://livekit.vnseea.vn
+2026-07-30T08:34:05+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1755 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1755_196ac0ea2b8f9cdc room_name=wowonder_live_live_1755_196ac0ea2b8f9cdc ws_url=wss://livekit.vnseea.vn
+2026-07-30T08:34:16+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1755 role=host status=200 blocked_reason= post_id=4375 stream_name=live_1755_196ac0ea2b8f9cdc room_name=wowonder_live_live_1755_196ac0ea2b8f9cdc ws_url=wss://livekit.vnseea.vn privacy_value=0 privacy_type=string
+2026-07-30T08:34:36+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=200 post_id=4375 stream_name=live_1755_196ac0ea2b8f9cdc room_name=wowonder_live_live_1755_196ac0ea2b8f9cdc ws_url=wss://livekit.vnseea.vn stream_state=live heartbeat_age=2
+2026-07-30T08:37:10+00:00 [vnseea_call_debug] type=live_join user_id=1 role=viewer status=200 post_id=4375 stream_name=live_1755_196ac0ea2b8f9cdc room_name=wowonder_live_live_1755_196ac0ea2b8f9cdc ws_url=wss://livekit.vnseea.vn stream_state=live heartbeat_age=0
+2026-07-30T08:37:35+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1755 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1755_5ab724e711c61191 room_name=wowonder_live_live_1755_5ab724e711c61191 ws_url=wss://livekit.vnseea.vn
+2026-08-04T03:30:36+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_358f4dfa747ee715 room_name=wowonder_live_live_1_358f4dfa747ee715 ws_url=wss://livekit.vnseea.vn
+2026-08-04T03:30:38+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_3aa8562521f608c1 room_name=wowonder_live_live_1_3aa8562521f608c1 ws_url=wss://livekit.vnseea.vn
+2026-08-04T03:30:41+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=500 blocked_reason=live_post_insert_failed stream_name=live_1_3aa8562521f608c1 privacy_value=0 privacy_type=string db_error_code=0
+2026-08-04T03:30:46+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=500 blocked_reason=live_post_insert_failed stream_name=live_1_3aa8562521f608c1 privacy_value=0 privacy_type=string db_error_code=0
+2026-08-04T03:30:48+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=500 blocked_reason=live_post_insert_failed stream_name=live_1_3aa8562521f608c1 privacy_value=0 privacy_type=string db_error_code=0
+2026-08-04T03:30:49+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=500 blocked_reason=live_post_insert_failed stream_name=live_1_3aa8562521f608c1 privacy_value=0 privacy_type=string db_error_code=0
+2026-08-04T03:35:19+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=500 blocked_reason=live_post_insert_failed stream_name=live_1_3aa8562521f608c1 privacy_value=0 privacy_type=string db_error_code=0
+2026-08-04T03:35:20+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=500 blocked_reason=live_post_insert_failed stream_name=live_1_3aa8562521f608c1 privacy_value=0 privacy_type=string db_error_code=0
+2026-08-04T03:35:20+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=500 blocked_reason=live_post_insert_failed stream_name=live_1_3aa8562521f608c1 privacy_value=0 privacy_type=string db_error_code=0
+2026-08-04T03:35:21+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=500 blocked_reason=live_post_insert_failed stream_name=live_1_3aa8562521f608c1 privacy_value=0 privacy_type=string db_error_code=0
+2026-08-04T03:35:22+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=500 blocked_reason=live_post_insert_failed stream_name=live_1_3aa8562521f608c1 privacy_value=0 privacy_type=string db_error_code=0
+2026-08-04T03:35:23+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=500 blocked_reason=live_post_insert_failed stream_name=live_1_3aa8562521f608c1 privacy_value=0 privacy_type=string db_error_code=0
+2026-08-04T03:35:24+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=500 blocked_reason=live_post_insert_failed stream_name=live_1_3aa8562521f608c1 privacy_value=0 privacy_type=string db_error_code=0
+2026-08-04T03:39:18+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_5289519ac7162320 room_name=wowonder_live_live_1_5289519ac7162320 ws_url=wss://livekit.vnseea.vn
+2026-08-04T03:39:37+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=500 blocked_reason=live_post_insert_failed stream_name=live_1_5289519ac7162320 privacy_value=0 privacy_type=string db_error_code=0
+2026-08-04T03:53:26+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_8e2d58f6566f43a5 room_name=wowonder_live_live_1_8e2d58f6566f43a5 ws_url=wss://livekit.vnseea.vn
+2026-08-04T03:53:41+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1 role=host status=200 blocked_reason= post_id=3929 stream_name=live_1_8e2d58f6566f43a5 room_name=wowonder_live_live_1_8e2d58f6566f43a5 ws_url=wss://livekit.vnseea.vn privacy_value=0 privacy_type=string
+2026-08-04T03:53:49+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1_f54d0c32baacf59c room_name=wowonder_live_live_1_f54d0c32baacf59c ws_url=wss://livekit.vnseea.vn
+2026-08-06T10:12:10+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1770 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1770_c3bbed9b998af449 room_name=wowonder_live_live_1770_c3bbed9b998af449 ws_url=wss://livekit.vnseea.vn
+2026-08-06T10:12:10+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1770 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1770_dd33f5ed7a7d1f3d room_name=wowonder_live_live_1770_dd33f5ed7a7d1f3d ws_url=wss://livekit.vnseea.vn
+2026-08-06T10:12:19+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1770 role=host status=500 blocked_reason=live_post_insert_failed stream_name=live_1770_dd33f5ed7a7d1f3d privacy_value=0 privacy_type=string db_error_code=0
+2026-08-06T10:12:22+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1770 role=host status=500 blocked_reason=live_post_insert_failed stream_name=live_1770_dd33f5ed7a7d1f3d privacy_value=0 privacy_type=string db_error_code=0
+2026-08-06T10:12:31+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1770 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1770_dced92bf2ed1ae54 room_name=wowonder_live_live_1770_dced92bf2ed1ae54 ws_url=wss://livekit.vnseea.vn
+2026-08-06T10:12:32+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1770 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1770_7377e2cf1edaf3ca room_name=wowonder_live_live_1770_7377e2cf1edaf3ca ws_url=wss://livekit.vnseea.vn
+2026-08-06T10:12:34+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1770 role=host status=500 blocked_reason=live_post_insert_failed stream_name=live_1770_7377e2cf1edaf3ca privacy_value=0 privacy_type=string db_error_code=0
+2026-08-06T10:12:37+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1770 role=host status=500 blocked_reason=live_post_insert_failed stream_name=live_1770_7377e2cf1edaf3ca privacy_value=0 privacy_type=string db_error_code=0
+2026-08-06T10:12:58+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1770 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1770_c46e78517bf15a5b room_name=wowonder_live_live_1770_c46e78517bf15a5b ws_url=wss://livekit.vnseea.vn
+2026-08-06T10:12:58+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1770 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1770_b41cc4146ad75967 room_name=wowonder_live_live_1770_b41cc4146ad75967 ws_url=wss://livekit.vnseea.vn
+2026-08-06T10:13:22+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1770 role=host status=500 blocked_reason=live_post_insert_failed stream_name=live_1770_b41cc4146ad75967 privacy_value=0 privacy_type=string db_error_code=0
+2026-08-06T10:13:54+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1770 role=host status=500 blocked_reason=live_post_insert_failed stream_name=live_1770_b41cc4146ad75967 privacy_value=0 privacy_type=string db_error_code=0
+2026-08-06T10:14:26+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1770 role=host status=500 blocked_reason=live_post_insert_failed stream_name=live_1770_b41cc4146ad75967 privacy_value=0 privacy_type=string db_error_code=0
+2026-08-06T10:22:11+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1770 role=host status=200 blocked_reason= post_id=4738 stream_name=live_1770_b41cc4146ad75967 room_name=wowonder_live_live_1770_b41cc4146ad75967 ws_url=wss://livekit.vnseea.vn privacy_value=0 privacy_type=string
+2026-08-06T10:23:02+00:00 [vnseea_call_debug] type=live_join user_id=5 role=viewer status=200 post_id=4738 stream_name=live_1770_b41cc4146ad75967 room_name=wowonder_live_live_1770_b41cc4146ad75967 ws_url=wss://livekit.vnseea.vn stream_state=live heartbeat_age=3
+2026-08-06T10:25:07+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1770 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1770_e3b770128a8b1f14 room_name=wowonder_live_live_1770_e3b770128a8b1f14 ws_url=wss://livekit.vnseea.vn
+2026-08-06T10:28:50+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1770 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1770_1b98183ea52941db room_name=wowonder_live_live_1770_1b98183ea52941db ws_url=wss://livekit.vnseea.vn
+2026-08-06T10:28:50+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1770 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1770_ab103028b1c15076 room_name=wowonder_live_live_1770_ab103028b1c15076 ws_url=wss://livekit.vnseea.vn
+2026-08-06T10:29:48+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1770 role=host status=200 blocked_reason= post_id=4739 stream_name=live_1770_ab103028b1c15076 room_name=wowonder_live_live_1770_ab103028b1c15076 ws_url=wss://livekit.vnseea.vn privacy_value=0 privacy_type=string
+2026-08-06T10:30:40+00:00 [vnseea_call_debug] type=live_join user_id=5 role=viewer status=200 post_id=4739 stream_name=live_1770_ab103028b1c15076 room_name=wowonder_live_live_1770_ab103028b1c15076 ws_url=wss://livekit.vnseea.vn stream_state=live heartbeat_age=3
+2026-08-06T10:30:43+00:00 [vnseea_call_debug] type=live_join user_id=5 role=viewer status=200 post_id=4739 stream_name=live_1770_ab103028b1c15076 room_name=wowonder_live_live_1770_ab103028b1c15076 ws_url=wss://livekit.vnseea.vn stream_state=live heartbeat_age=2
+2026-08-06T10:30:46+00:00 [vnseea_call_debug] type=live_join user_id=5 role=viewer status=200 post_id=4739 stream_name=live_1770_ab103028b1c15076 room_name=wowonder_live_live_1770_ab103028b1c15076 ws_url=wss://livekit.vnseea.vn stream_state=live heartbeat_age=1
+2026-08-06T10:30:49+00:00 [vnseea_call_debug] type=live_join user_id=5 role=viewer status=200 post_id=4739 stream_name=live_1770_ab103028b1c15076 room_name=wowonder_live_live_1770_ab103028b1c15076 ws_url=wss://livekit.vnseea.vn stream_state=live heartbeat_age=0
+2026-08-06T10:30:52+00:00 [vnseea_call_debug] type=live_join user_id=5 role=viewer status=200 post_id=4739 stream_name=live_1770_ab103028b1c15076 room_name=wowonder_live_live_1770_ab103028b1c15076 ws_url=wss://livekit.vnseea.vn stream_state=live heartbeat_age=3
+2026-08-06T10:40:40+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1770 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1770_0c51384494b25cad room_name=wowonder_live_live_1770_0c51384494b25cad ws_url=wss://livekit.vnseea.vn
+2026-08-06T10:40:40+00:00 [vnseea_call_debug] type=live_bootstrap user_id=1770 role=host status=200 blocked_reason= enabled=1 can_use_live=1 livekit_ready=1 active_live=0 stream_name=live_1770_5fad8cb1f8e2f666 room_name=wowonder_live_live_1770_5fad8cb1f8e2f666 ws_url=wss://livekit.vnseea.vn
+2026-08-06T10:42:04+00:00 [vnseea_call_debug] type=live_create source=xhr user_id=1770 role=host status=200 blocked_reason= post_id=4740 stream_name=live_1770_0c51384494b25cad room_name=wowonder_live_live_1770_0c51384494b25cad ws_url=wss://livekit.vnseea.vn privacy_value=0 privacy_type=string
+2026-08-06T10:42:29+00:00 [vnseea_call_debug] type=live_join user_id=5 role=viewer status=200 post_id=4740 stream_name=live_1770_0c51384494b25cad room_name=wowonder_live_live_1770_0c51384494b25cad ws_url=wss://livekit.vnseea.vn stream_state=live heartbeat_age=1
+2026-09-04T03:26:17+00:00 [vnseea_call_debug] type=call_realtime_publish event=incoming call_id=44 context=direct http_status=0 duration_ms=251 error=Failed to connect to 127.0.0.1 port 3015 after 251 ms: Timeout was reached response_present=0
+2026-09-04T03:26:17+00:00 [vnseea_call_debug] type=call_push_dispatch_v2 source=nuxt call_id=44 call_type=video from_id=1 to_id=5 onesignal=unavailable voip=unavailable
+2026-09-04T03:37:53+00:00 [vnseea_call_debug] type=call_realtime_publish event=incoming call_id=98 context=direct http_status=200 duration_ms=2 error=- response_present=1
+2026-09-04T03:37:53+00:00 [vnseea_call_debug] type=call_push_dispatch_v2 source=nuxt call_id=98 call_type=audio from_id=1 to_id=5 onesignal=unavailable voip=unavailable
+2026-09-04T03:38:04+00:00 [vnseea_call_debug] type=call_realtime_publish event=answered call_id=98 context=direct http_status=200 duration_ms=3 error=- response_present=1
+2026-09-04T03:39:40+00:00 [vnseea_call_debug] type=call_realtime_publish event=sync call_id=4 context=group http_status=200 duration_ms=5 error=- response_present=1

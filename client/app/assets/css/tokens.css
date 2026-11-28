@@ -1,0 +1,368 @@
+/* English description: Defines the shared VNSEEA design tokens and reusable visual utility classes. */
+
+
+
+/* ============================================================
+   VNSEEA Design Tokens
+   Khai báo 1 lần, dùng khắp nơi.
+   Import trong main.css: @import "./tokens.css";
+   ============================================================ */
+
+/* ──────────────────────────────────────────────────────────── 
+   1. FONTS
+   - Primary: Inter — UI font chuẩn, hỗ trợ Vietnamese tốt,
+     fallback hệ thống iOS/Android đều ok
+   - Secondary: Be Vietnam Pro — font Việt chuyên dụng,
+     dùng cho heading nổi bật
+   ──────────────────────────────────────────────────────────── */
+:root {
+  --font-primary: "Inter", "SF Pro Display", -apple-system, "Segoe UI",
+    "Roboto", "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-secondary: "Be Vietnam Pro", "Inter", -apple-system, "Segoe UI",
+    "Roboto", sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", "Fira Code", "Cascadia Code",
+    monospace;
+}
+
+/* ──────────────────────────────────────────────────────────── 
+   2. COLORS
+   Primary   = đỏ #B91C1C chủ đạo (brand)
+   Secondary = slate tối cho text / neutral
+   Accent    = cam/vàng cho highlight
+   Status    = success / warning / error / info
+   ──────────────────────────────────────────────────────────── */
+:root {
+  /* Primary */
+  --color-primary-50: #fef2f2;
+  --color-primary-100: #fee2e2;
+  --color-primary-200: #fecaca;
+  --color-primary-300: #fca5a5;
+  --color-primary-400: #ef4444;
+  --color-primary-500: #b91c1c;
+  --color-primary-600: #b91c1c;
+  --color-primary-700: #991b1b;
+  --color-primary-800: #991b1b;
+  --color-primary-900: #7f1d1d;
+  --color-primary-950: #450a0a;
+  --color-primary: var(--color-primary-500);
+  --ui-primary: var(--color-primary-500);
+
+  /* Brand contrast */
+  --color-on-brand: #ffffff;
+  --color-on-brand-secondary: #fee2e2;
+  --color-on-light-surface: #0f172a;
+  --border-on-brand: rgba(255, 255, 255, 0.25);
+  --bg-on-brand-subtle: rgba(255, 255, 255, 0.12);
+  --bg-on-brand-hover: rgba(255, 255, 255, 0.22);
+  --bg-on-brand-active: rgba(255, 255, 255, 0.25);
+  --border-on-brand-subtle: rgba(255, 255, 255, 0.18);
+  --border-on-brand-hover: rgba(255, 255, 255, 0.30);
+  --border-on-brand-strong: rgba(255, 255, 255, 0.35);
+  --text-on-brand-subtle: rgba(255, 255, 255, 0.60);
+  --text-on-brand-muted: rgba(255, 255, 255, 0.72);
+  --text-on-brand-strong: rgba(255, 255, 255, 0.95);
+
+  /* Secondary (neutral / slate) */
+  --color-secondary-50: #f8fafc;
+  --color-secondary-100: #f1f5f9;
+  --color-secondary-200: #e2e8f0;
+  --color-secondary-300: #cbd5e1;
+  --color-secondary-400: #94a3b8;
+  --color-secondary-500: #64748b;
+  --color-secondary-600: #475569;
+  --color-secondary-700: #334155;
+  --color-secondary-800: #1e293b;
+  --color-secondary-900: #0f172a;
+
+  /* Accent */
+  --color-accent-50: #fff7eb;
+  --color-accent-100: #ffedd5;
+  --color-accent-500: #f59e0b;
+  --color-accent-600: #d97706;
+  --color-accent-700: #b45309;
+
+  /* Status */
+  --color-success: #0ea5e9;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+  --color-info: var(--bg-brand);
+}
+
+/* ──────────────────────────────────────────────────────────── 
+   3. TEXT STYLES
+   Tổ chức theo cấp bậc:
+     display  — số liệu lớn, hero
+     heading  — tiêu đề section
+     title    — tiêu đề card/item
+     body     — nội dung chính
+     caption  — phụ đề, thời gian
+     label    — nhãn, badge, tag
+   Mỗi cấp có: primary (đậm) + secondary (nhạt)
+   ──────────────────────────────────────────────────────────── */
+:root {
+  /* Font sizes */
+  --text-display: 28px;
+  --text-heading: 20px;
+  --text-title: 15px;
+  --text-body: 14px;
+  --text-caption: 12px;
+  --text-label: 11px;
+  --text-micro: 10px;
+
+  /* Font weights */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --weight-extrabold: 800;
+
+  /* Line heights */
+  --leading-tight: 1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.75;
+
+  /* Text colors: primary = chính, secondary = phụ */
+  --text-primary: #0f172a;
+  --text-secondary: var(--color-secondary-500);    /* #64748b */
+  --text-tertiary: #94a3b8;     /* #94a3b8 */
+  --text-inverse: var(--color-on-brand);
+  --text-on-brand-secondary: var(--color-on-brand-secondary);
+  --text-brand: var(--color-primary-500);           /* #B91C1C */
+  --text-link: var(--color-primary-600);            /* #B91C1C */
+  --text-danger: var(--color-error);
+  --text-success: var(--color-success);
+}
+
+/* ──────────────────────────────────────────────────────────── 
+   4. ICON TOKENS
+     primary   = màu đậm, rõ ràng (action chính)
+     secondary = màu nhạt (trang trí, phụ)
+   ──────────────────────────────────────────────────────────── */
+:root {
+  /* Icon sizes */
+  --icon-xs: 14px;
+  --icon-sm: 16px;
+  --icon-md: 20px;
+  --icon-lg: 24px;
+  --icon-xl: 32px;
+
+  /* Icon colors */
+  --icon-primary: #000000;
+  --icon-secondary: var(--color-secondary-400);   /* #94a3b8 — nhạt */
+  --icon-brand: var(--color-primary-500);          /* #B91C1C */
+  --icon-inverse: var(--color-on-brand);
+  --icon-danger: var(--color-error);
+  --icon-success: var(--color-success);
+}
+
+/* ──────────────────────────────────────────────────────────── 
+   5. SURFACES & BORDERS
+   ──────────────────────────────────────────────────────────── */
+:root {
+  --bg-base: #f1f4fb;
+  --bg-surface: #ffffff;
+  --bg-surface-hover: #fff7f7;
+  --bg-surface-active: #fef2f2;
+  --bg-muted: var(--color-secondary-100);
+  --bg-brand: var(--color-primary-500);
+  --bg-brand-hover: var(--color-primary-700);
+  --bg-brand-gradient: linear-gradient(145deg, var(--bg-brand-hover) 0%, var(--bg-brand) 100%);
+  --bg-media: #0f172a;
+  --bg-danger-subtle: color-mix(in srgb, var(--color-error) 10%, var(--bg-surface));
+
+  --text-media: #ffffff;
+  --text-media-muted: rgba(255, 255, 255, 0.72);
+
+  --border-light: rgba(185, 28, 28, 0.08);
+  --border-default: rgba(185, 28, 28, 0.12);
+  --border-strong: rgba(185, 28, 28, 0.20);
+  --border-media: rgba(255, 255, 255, 0.16);
+
+  /* Nuxt UI semantic aliases inherit the project tokens in every color mode. */
+  --ui-text-dimmed: var(--text-tertiary);
+  --ui-text-muted: var(--text-secondary);
+  --ui-text-toned: var(--text-secondary);
+  --ui-text: var(--text-primary);
+  --ui-text-highlighted: var(--text-primary);
+  --ui-text-inverted: var(--color-on-brand);
+  --ui-bg: var(--bg-surface);
+  --ui-bg-muted: var(--bg-muted);
+  --ui-bg-elevated: var(--bg-surface-hover);
+  --ui-bg-accented: var(--bg-surface-active);
+  --ui-border: var(--border-light);
+  --ui-border-muted: var(--border-light);
+  --ui-border-accented: var(--border-light);
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+}
+
+/* ──────────────────────────────────────────────────────────── 
+   6. SHADOWS
+   ──────────────────────────────────────────────────────────── */
+:root {
+  --shadow-sm: 0 2px 8px rgba(185, 28, 28, 0.04);
+  --shadow-md: 0 4px 20px rgba(185, 28, 28, 0.06);
+  --shadow-lg: 0 8px 32px rgba(185, 28, 28, 0.09);
+  --shadow-xl: 0 12px 40px rgba(185, 28, 28, 0.13);
+  --shadow-brand: 0 4px 14px rgba(185, 28, 28, 0.28);
+  --shadow-brand-header: 0 4px 20px rgba(185, 28, 28, 0.35);
+  --shadow-on-brand-control: 0 2px 10px rgba(0, 0, 0, 0.14);
+}
+
+/* ──────────────────────────────────────────────────────────── 
+   7. SPACING (dùng cho padding/margin nhất quán)
+   ──────────────────────────────────────────────────────────── */
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+}
+
+/* ──────────────────────────────────────────────────────────── 
+   8. TRANSITIONS
+   ──────────────────────────────────────────────────────────── */
+:root {
+  --ease-default: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --duration-fast: 150ms;
+  --duration-normal: 200ms;
+  --duration-slow: 300ms;
+}
+
+/* ============================================================
+   UTILITY CLASSES — gọi ra dùng trực tiếp
+   ============================================================ */
+
+/* --- Text Utilities --- */
+.text-display       { font-family: var(--font-secondary); font-size: var(--text-display); font-weight: var(--weight-extrabold); line-height: var(--leading-tight); letter-spacing: -0.02em; }
+.text-heading       { font-family: var(--font-secondary); font-size: var(--text-heading); font-weight: var(--weight-bold); line-height: var(--leading-tight); letter-spacing: -0.01em; }
+.text-title-primary { font-family: var(--font-primary); font-size: var(--text-title); font-weight: var(--weight-bold); line-height: var(--leading-tight); color: var(--text-primary); }
+.text-title-secondary { font-family: var(--font-primary); font-size: var(--text-title); font-weight: var(--weight-semibold); line-height: var(--leading-tight); color: var(--text-secondary); }
+.text-body-primary  { font-family: var(--font-primary); font-size: var(--text-body); font-weight: var(--weight-regular); line-height: var(--leading-relaxed); color: var(--text-primary); }
+.text-body-secondary { font-family: var(--font-primary); font-size: var(--text-body); font-weight: var(--weight-regular); line-height: var(--leading-relaxed); color: var(--text-secondary); }
+.text-caption-primary { font-family: var(--font-primary); font-size: var(--text-caption); font-weight: var(--weight-medium); line-height: var(--leading-normal); color: var(--text-primary); }
+.text-caption-secondary { font-family: var(--font-primary); font-size: var(--text-caption); font-weight: var(--weight-regular); line-height: var(--leading-normal); color: var(--text-secondary); }
+.text-label-primary { font-family: var(--font-primary); font-size: var(--text-label); font-weight: var(--weight-bold); line-height: 1; letter-spacing: 0.05em; text-transform: uppercase; color: var(--text-primary); }
+.text-label-secondary { font-family: var(--font-primary); font-size: var(--text-label); font-weight: var(--weight-semibold); line-height: 1; letter-spacing: 0.05em; text-transform: uppercase; color: var(--text-tertiary); }
+.text-brand         { color: var(--text-brand); }
+.text-on-brand-secondary { color: var(--text-on-brand-secondary); }
+.text-link          { color: var(--text-link); }
+.text-link:hover    { text-decoration: underline; }
+
+/* --- Icon Utilities --- */
+.icon-xs            { width: var(--icon-xs); height: var(--icon-xs); }
+.icon-sm            { width: var(--icon-sm); height: var(--icon-sm); }
+.icon-md            { width: var(--icon-md); height: var(--icon-md); }
+.icon-lg            { width: var(--icon-lg); height: var(--icon-lg); }
+.icon-xl            { width: var(--icon-xl); height: var(--icon-xl); }
+.icon-primary       { color: var(--icon-primary); }
+.icon-secondary     { color: var(--icon-secondary); }
+.icon-brand         { color: var(--icon-brand); }
+.icon-inverse       { color: var(--icon-inverse); }
+.icon-danger        { color: var(--icon-danger); }
+
+/* --- Surface Utilities --- */
+.surface-base       { background-color: var(--bg-base); }
+.surface-card       { background-color: var(--bg-surface); border: 1px solid var(--border-light); border-radius: var(--radius-xl); box-shadow: var(--shadow-md); }
+.surface-card-hover { background-color: var(--bg-surface); border: 1px solid var(--border-light); border-radius: var(--radius-xl); box-shadow: var(--shadow-md); transition: box-shadow var(--duration-normal) var(--ease-default); }
+.surface-card-hover:hover { box-shadow: var(--shadow-lg); }
+.surface-brand      { background-color: var(--bg-brand); color: var(--text-inverse); border-color: var(--border-on-brand); }
+.surface-muted      { background-color: var(--bg-muted); }
+
+/* --- Button Base Utilities --- */
+.btn-primary        { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 8px 20px; background: var(--bg-brand); color: var(--text-inverse); font-family: var(--font-primary); font-size: var(--text-body); font-weight: var(--weight-semibold); border-radius: var(--radius-full); box-shadow: var(--shadow-brand); border: 1px solid var(--border-on-brand); cursor: pointer; }
+.btn-primary:hover  { background: var(--bg-brand-hover);}
+.btn-primary:active { transform: scale(0.97); }
+
+.btn-secondary      { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 8px 20px; background: transparent; color: var(--text-brand); font-family: var(--font-primary); font-size: var(--text-body); font-weight: var(--weight-semibold); border-radius: var(--radius-full); border: 1px solid var(--border-default); cursor: pointer;}
+.btn-secondary:hover { background: var(--bg-surface-active); border-color: var(--border-strong); }
+
+.btn-ghost          { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 8px 16px; background: transparent; color: var(--text-secondary); font-family: var(--font-primary); font-size: var(--text-body); font-weight: var(--weight-medium); border-radius: var(--radius-md); border: none; cursor: pointer; transition: all var(--duration-fast) var(--ease-default); }
+.btn-ghost:hover    { background: var(--bg-surface-hover); color: var(--text-brand); }
+
+/* --- Avatar Utilities --- */
+.avatar-sm          { width: 32px; height: 32px; border-radius: var(--radius-full); display: flex; align-items: center; justify-content: center; font-size: var(--text-micro); font-weight: var(--weight-bold); }
+.avatar-md          { width: 40px; height: 40px; border-radius: var(--radius-full); display: flex; align-items: center; justify-content: center; font-size: var(--text-caption); font-weight: var(--weight-bold); }
+.avatar-lg          { width: 48px; height: 48px; border-radius: var(--radius-full); display: flex; align-items: center; justify-content: center; font-size: var(--text-body); font-weight: var(--weight-bold); }
+.avatar-xl          { width: 64px; height: 64px; border-radius: var(--radius-full); display: flex; align-items: center; justify-content: center; font-size: var(--text-title); font-weight: var(--weight-bold); }
+.avatar-brand       { background: var(--bg-brand); color: var(--text-inverse); box-shadow: 0 4px 12px rgba(185, 28, 28, 0.2); }
+.avatar-muted       { background: var(--color-secondary-200); color: var(--color-secondary-600); }
+
+/* --- Scrollbar hide --- */
+.scrollbar-hide { scrollbar-width: none; -ms-overflow-style: none; }
+.scrollbar-hide::-webkit-scrollbar { display: none; }
+
+
+/* ──────────────────────────────────────────────────────────── 
+   9. DARK MODE TOKENS (#0A1A2E Slate Tech)
+   ──────────────────────────────────────────────────────────── */
+html.dark,
+.dark {
+  /* Surface & Page Backgrounds */
+  --bg-base: #0A1A2E;
+  --bg-surface: #142230;
+  --bg-surface-hover: #1e3246;
+  --bg-surface-active: #243b52;
+  --bg-muted: #1a2b3c;
+  --bg-brand: var(--color-primary-500);      /* #B91C1C */
+  --bg-brand-hover: var(--color-primary-700);/* #991B1B */
+
+  /* Text Colors — Pure White & Bright Silver Tones for Dark Mode */
+  --text-primary: #ffffff;
+  --text-secondary: #e2e8f0;
+  --text-tertiary: #cbd5e1;
+  --text-inverse: var(--color-on-brand);
+  --text-brand: #ef4444;                     /* Bright crimson on dark surface */
+  --text-link: #ef4444;
+
+  /* Icon Colors */
+  --icon-primary: #ffffff;
+  --icon-secondary: #e2e8f0;
+  --icon-brand: #ef4444;
+  --icon-inverse: var(--color-on-brand);
+
+  /* Borders & Shadows */
+  --border-light: rgba(255, 255, 255, 0.08);
+  --border-default: rgba(255, 255, 255, 0.12);
+  --border-strong: rgba(255, 255, 255, 0.20);
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.45);
+  --shadow-xl: 0 12px 40px rgba(0, 0, 0, 0.55);
+
+  /* Tailwind Slate / Gray / Neutral text color overrides for Dark Mode */
+  --color-slate-950: #ffffff;
+  --color-slate-900: #ffffff;
+  --color-slate-800: #f8fafc;
+  --color-slate-700: #f1f5f9;
+  --color-slate-600: #e2e8f0;
+  --color-slate-500: #cbd5e1;
+  --color-slate-400: #94a3b8;
+
+  --color-gray-950: #ffffff;
+  --color-gray-900: #ffffff;
+  --color-gray-800: #f8fafc;
+  --color-gray-700: #f1f5f9;
+  --color-gray-600: #e2e8f0;
+  --color-gray-500: #cbd5e1;
+  --color-gray-400: #94a3b8;
+
+  --color-secondary-950: #ffffff;
+  --color-secondary-900: #ffffff;
+  --color-secondary-800: #f8fafc;
+  --color-secondary-700: #f1f5f9;
+  --color-secondary-600: #e2e8f0;
+  --color-secondary-500: #cbd5e1;
+  --color-secondary-400: #94a3b8;
+}

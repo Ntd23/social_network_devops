@@ -1,0 +1,307 @@
+<!-- Description: Renders page banner and avatar uploading inputs with drag-n-drop preview settings. -->
+<template>
+  <CommunitySettingsSectionCard
+    :eyebrow="$t('community.pageSettings.sidebar.media.eyebrow')"
+    :title="$t('community.pageSettings.sidebar.media.title')"
+    :description="$t('community.pageSettings.sidebar.media.desc')"
+    icon="i-ph-image-bold"
+    :translate-text="false"
+  >
+    <div class="py-4">
+      <div class="page-preview">
+        <!-- Banner Container -->
+        <div class="page-preview__banner" :style="bannerStyle">
+          <!-- Dark gradient overlay for banner text readability -->
+          <div class="page-preview__overlay" />
+
+          <!-- Banner Upload trigger button -->
+          <div class="page-preview__banner-upload">
+            <button type="button" class="upload-btn" @click="bannerInput?.click()">
+              <Icon name="i-ph-camera-bold" class="upload-btn__icon" />
+            </button>
+            <input
+              ref="bannerInput"
+              type="file"
+              accept="image/*"
+              class="hidden-input"
+              @change="onFileChange($event, 'bannerUrl')"
+            >
+          </div>
+
+          <!-- Profile Avatar Wrapper -->
+          <div class="page-preview__avatar-wrapper">
+            <div class="page-preview__avatar">
+              <img
+                v-if="modelValue.avatarUrl || previewPage?.avatar"
+                :src="modelValue.avatarUrl || previewPage?.avatar"
+                :alt="modelValue.name"
+                class="page-preview__avatar-img"
+              >
+              <span v-else>{{ initials }}</span>
+
+              <!-- Avatar Upload trigger button -->
+              <button type="button" class="avatar-upload-btn" @click="avatarInput?.click()">
+                <Icon name="i-ph-camera-bold" class="avatar-upload-btn__icon" />
+              </button>
+              <input
+                ref="avatarInput"
+                type="file"
+                accept="image/*"
+                class="hidden-input"
+                @change="onFileChange($event, 'avatarUrl')"
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="h-20 sm:h-24" />
+    </div>
+  </CommunitySettingsSectionCard>
+</template>
+
+<script setup lang="ts">
+import { ref, computed } from "vue"
+import CommunitySettingsSectionCard from "./SettingsSectionCard.vue"
+import { getCommunityInitials } from "../../domain/services/community-helpers.service"
+import type {
+  CommunityPageRecord,
+  CommunityPageSettingsDraft,
+} from "../../domain/types/community.types"
+
+const props = defineProps<{
+  modelValue: CommunityPageSettingsDraft
+  previewPage?: CommunityPageRecord | null
+}>()
+
+const emit = defineEmits<{
+  "update:modelValue": [value: CommunityPageSettingsDraft]
+}>()
+
+const bannerInput = ref<HTMLInputElement | null>(null)
+const avatarInput = ref<HTMLInputElement | null>(null)
+
+const initials = computed(() => getCommunityInitials(props.modelValue.name || props.previewPage?.name || ""))
+
+const bannerStyle = computed(() => {
+  const banner = props.previewPage?.banner
+  if (!banner) return { backgroundColor: "var(--bg-muted)" }
+
+  // Already a CSS gradient or url() value
+  if (banner.startsWith("linear-gradient") || banner.startsWith("radial-gradient")) {
+    return { background: banner }
+  }
+
+  if (banner.includes("url(")) {
+    return { background: banner }
+  }
+
+  // Blob URL or regular image URL — render as background-image
+  if (banner.startsWith("blob:") || banner.startsWith("http://") || banner.startsWith("https://") || banner.startsWith("/")) {
+    return { backgroundImage: `url(${banner})`, backgroundSize: "cover", backgroundPosition: "center" }
+  }
+
+  // Fallback to accent color
+  return { backgroundColor: props.previewPage?.accent || "var(--bg-muted)" }
+})
+
+function onFileChange(event: Event, field: "avatarUrl" | "bannerUrl") {
+  const target = event.target as HTMLInputElement
+  if (target.files && target.files[0]) {
+    const file = target.files[0]
+    const newDraft = { ...props.modelValue }
+    
+    newDraft[field] = URL.createObjectURL(file)
+    
+    if (field === "avatarUrl") {
+      newDraft.avatarFile = file
+    } else if (field === "bannerUrl") {
+      newDraft.bannerFile = file
+    }
+
+    emit("update:modelValue", newDraft)
+  }
+}
+</script>
+
+<style scoped>
+.page-preview {
+  position: relative;
+  width: 100%;
+}
+
+.page-preview__banner {
+  position: relative;
+  width: 100%;
+  height: 360px;
+  overflow: hidden;
+  border-radius: 24px;
+  background-color: var(--bg-muted);
+  background-size: cover;
+  background-position: center;
+}
+
+.page-preview__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top,
+      color-mix(in srgb, var(--color-secondary-900) 30%, transparent),
+      transparent);
+}
+
+/* =========================
+   Banner Upload
+ ========================= */
+
+.page-preview__banner-upload {
+  position: absolute;
+  right: 24px;
+  bottom: 24px;
+  z-index: 2;
+}
+
+/* =========================
+   Avatar
+ ========================= */
+
+.page-preview__avatar-wrapper {
+  position: absolute;
+  left: 48px;
+  bottom: -80px;
+  z-index: 10;
+}
+
+.page-preview__avatar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 176px;
+  height: 176px;
+
+  overflow: hidden;
+
+  border: 8px solid var(--bg-surface);
+  border-radius: 999px;
+
+  background: var(--bg-brand);
+
+  box-shadow: var(--shadow-lg);
+
+  color: var(--text-inverse);
+  font-size: 42px;
+  font-weight: 900;
+}
+
+.page-preview__avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* =========================
+   Buttons
+ ========================= */
+
+.upload-btn,
+.avatar-upload-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 999px;
+
+  background: var(--bg-surface);
+  color: var(--text-primary);
+
+  cursor: pointer;
+
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+.upload-btn:hover,
+.avatar-upload-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Banner button */
+
+.upload-btn {
+  width: 48px;
+  height: 48px;
+  box-shadow: var(--shadow-md);
+}
+
+/* Avatar button */
+
+.avatar-upload-btn {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+
+  width: 48px;
+  height: 48px;
+
+  border: 1px solid var(--border-light);
+
+  box-shadow: var(--shadow-sm);
+}
+
+.upload-btn__icon,
+.avatar-upload-btn__icon {
+  width: 24px;
+  height: 24px;
+}
+
+/* =========================
+   Hidden Input
+ ========================= */
+
+.hidden-input {
+  display: none;
+}
+
+/* =========================
+   Responsive
+ ========================= */
+
+@media (max-width: 640px) {
+  .page-preview__banner {
+    height: 280px;
+    border-radius: 20px;
+  }
+
+  .page-preview__banner-upload {
+    right: 16px;
+    bottom: 16px;
+  }
+
+  .page-preview__avatar-wrapper {
+    left: 24px;
+    bottom: -64px;
+  }
+
+  .page-preview__avatar {
+    width: 128px;
+    height: 128px;
+    border-width: 6px;
+    font-size: 30px;
+  }
+
+  .upload-btn,
+  .avatar-upload-btn {
+    width: 40px;
+    height: 40px;
+  }
+
+  .upload-btn__icon,
+  .avatar-upload-btn__icon {
+    width: 20px;
+    height: 20px;
+  }
+}
+</style>

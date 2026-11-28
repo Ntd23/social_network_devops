@@ -1,0 +1,11 @@
+.git
+.gitignore
+client
+upload
+cache
+*.sql
+*.md
+config.php
+sess_*
+docker-compose.yaml
+nginx
