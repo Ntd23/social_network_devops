@@ -35,6 +35,7 @@ jobs:
     - name: Kích hoạt pnpm và tải thư viện Nuxt
       working-directory: ./client
       run: |
+        cp .env.example .env
         corepack enable && corepack prepare pnpm@latest --activate
         pnpm install --frozen-lockfile
     - name: 1.4. Kiểm tra Unit Test, Realtime & Build thử Nuxt (Bắt lỗi .vue/.ts/.mjs)
