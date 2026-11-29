@@ -1,36 +1,96 @@
-name: CI/CD Deploy VNSEEA by Devops
+name: CI/CD Pipeline - Test, Build & Deploy VNSEEA
 
-# Tự động chạy mỗi khi có người push code lên nhánh main (hoặc bấm nút chạy tay trên web GitHub)
 on:
   push:
     branches:
-      - main
+    - main
   workflow_dispatch:
 
+
 jobs:
-  deploy:
-    # Chỉ định chạy trực tiếp trên máy chủ Ubuntu của bạn (Self-Hosted Runner)
-    runs-on: self-hosted
+  # =========================================================================
+  # GIAI ĐOẠN 1: CI (CONTINUOUS INTEGRATION) - KIỂM TRA CODE & CẤU HÌNH
+  # Chạy trên máy chủ đám mây miễn phí của GitHub (ubuntu-latest)
+  # =========================================================================
+  ci-test:
+    name: 1. CI - Kiểm tra cú pháp Code & Docker
+    runs-on: ubuntu-latest
+
     steps:
-      - name: 1. Kéo mã nguồn mới nhất từ GitHub về máy chủ
-        uses: actions/checkout@v4
+    - name: 1.1. Tải mã nguồn để kiểm tra
+      uses: actions/checkout@v4
 
-      - name: 2. Tạo thư mục upload và giữ nguyên dữ liệu ảnh cũ
-        run: |
-          mkdir -p $HOME/vnseea-storage/upload
-          chmod -R 777 $HOME/vnseea-storage/upload
-          rm -rf ./upload
-          ln -s $HOME/vnseea-storage/upload ./upload
+    - name: 1.2. Kiểm tra lỗi cú pháp các file PHP chính (PHP Lint)
+      run: |
+        php -l index.php
+        php -l requests.php
+        php -l api-v2.php
+        php -l admincp.php
+        php -l workers/push-delivery-worker.php
 
-      - name: 3. Nạp config.php và client/.env bảo mật từ GitHub Secrets
-        env: 
-          SECRET_CONFIG_PHP: ${{ secrets.CONFIG_PHP }}
-          SECRET_CLIENT_ENV: ${{ secrets.CLIENT_ENV }}
-        run: |
-          printf "%s\n" "$SECRET_CONFIG_PHP" > ./config.php
-          printf "%s\n" "$SECRET_CLIENT_ENV" > ./client/.env
-     
-      - name: 4. Build và Khởi chạy toàn bộ hệ thống bằng Docker Compose
-        run: |
-          docker compose up -d --build
-          docker image prune -f
+    - name: 1.3. Cài đặt Node.js 23 & pnpm trên GitHub Cloud (Có Cache)
+      uses: actions/setup-node@v4
+      with:
+        node-version: '23'
+    - name: Kích hoạt pnpm và tải thư viện Nuxt
+      working-directory: ./client
+      run: |
+        corepack enable && corepack prepare pnpm@latest --activate
+        pnpm install --frozen-lockfile
+    - name: 1.4. Kiểm tra Unit Test, Realtime & Build thử Nuxt (Bắt lỗi .vue/.ts/.mjs)
+      working-directory: ./client
+      run: |
+        node --check realtime/notification-server.mjs
+        pnpm run test:content-audience
+        pnpm run test:group-call:contract
+        pnpm run test:points-transfer:contract
+        NODE_OPTIONS="--max-old-space-size=4608" pnpm exec nuxt build
+    - name: 1.5. Kiểm tra tính hợp lệ của docker-compose.yaml
+      run: |
+        touch config.php client/.env
+        docker compose config -q
+
+  # =========================================================================
+  # GIAI ĐOẠN 2: CD (CONTINUOUS DEPLOYMENT) - BUILD, DEPLOY & VERIFY
+  # Chỉ chạy trên Server của bạn (self-hosted) KHI GIAI ĐOẠN 1 ĐÃ THÀNH CÔNG!
+  # =========================================================================
+  cd-deploy:
+    name: 2. CD - Build Image, Deploy & Smoke Test
+    needs: ci-test
+    runs-on: self-hosted
+
+    steps:
+    - name: 2.1. Kéo mã nguồn đã vượt qua bài Test về Server
+      uses: actions/checkout@v4
+
+    - name: 2.2. Nối thư mục lưu trữ ảnh upload cố định
+      run: |
+        mkdir -p $HOME/vnseea-storage/upload
+        chmod -R 777 $HOME/vnseea-storage/upload
+        rm -rf ./upload
+        ln -s $HOME/vnseea-storage/upload ./upload
+
+    - name: 2.3. Nạp config.php và client/.env bảo mật từ GitHub Secrets
+      env:
+        SECRET_CONFIG_PHP: ${{ secrets.CONFIG_PHP }}
+        SECRET_CLIENT_ENV: ${{ secrets.CLIENT_ENV }}
+      run: |
+        printf "%s\n" "$SECRET_CONFIG_PHP" > ./config.php
+        printf "%s\n" "$SECRET_CLIENT_ENV" > ./client/.env
+        grep -q "MEDIA_BASE_URL" ./client/.env || echo "MEDIA_BASE_URL=https://media.vnseea.vn" >> ./client/.env
+        grep -q "NUXT_ALLOWED_HOSTS" ./client/.env || echo "NUXT_ALLOWED_HOSTS=192.168.1.223,vnseea-docker.duckdns.org,localhost" >> ./client/.env
+
+    - name: 2.4. BUILD - Đóng gói Docker Image mới (Chưa tắt container cũ)
+      run: |
+        docker compose build
+
+    - name: 2.5. DEPLOY - Khởi chạy các Container với Image mới
+      run: |
+        docker compose up -d
+        docker image prune -f
+
+    - name: 2.6. VERIFY (Smoke Test) - Kiểm tra các Container và Cổng Web
+      run: |
+        sleep 10
+        docker compose ps
+        curl -I -s http://127.0.0.1:8080 | head -n 5
