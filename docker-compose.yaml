@@ -1,7 +1,6 @@
 services:
   php-fpm:
-    build: .
-    image: dung23/vnseea:php:latest
+    image: dung23/vnseea:php-latest
     restart: unless-stopped
     volumes:
       - ./config.php:/var/www/html/config.php:ro
@@ -13,7 +12,6 @@ services:
       - mariadb
 
   nuxt:
-    build: ./client
     image: dung23/vnseea:client-latest
     restart: unless-stopped
     env_file:
