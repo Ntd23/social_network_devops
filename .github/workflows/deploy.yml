@@ -73,12 +73,13 @@ jobs:
       - name: 2.1. Đồng bộ file cấu hình về Server
         uses: actions/checkout@v4
 
-      - name: 2.2. Gắn thư mục lưu trữ ảnh upload cố định
+      - name: 2.2. Gắn thư mục lưu trữ ảnh upload & chứng chỉ SSL cố định
         run: |
-          mkdir -p $HOME/vnseea-storage/upload
+          mkdir -p $HOME/vnseea-storage/upload $HOME/vnseea-storage/ssl
           chmod -R 777 $HOME/vnseea-storage/upload
-          rm -rf ./upload
+          rm -rf ./upload ./nginx/ssl
           ln -s $HOME/vnseea-storage/upload ./upload
+          ln -s $HOME/vnseea-storage/ssl ./nginx/ssl
 
       - name: 2.3. Nạp config.php và client/.env từ Secrets
         env:
@@ -105,4 +106,4 @@ jobs:
         run: |
           sleep 10
           docker compose ps
-          curl -I -s http://127.0.0.1:8080 | head -n 5
+           curl -k -I -s https://127.0.0.1 | head -n 5
