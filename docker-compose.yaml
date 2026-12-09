@@ -10,6 +10,12 @@ services:
       - frontend-net
     depends_on:
       - mariadb
+    logging:
+      driver: syslog
+      options:
+        syslog-address: "udp://192.168.1.20:5140"
+        tag: "vnseea-php"
+        mode: "non-blocking"
 
   nuxt:
     image: dung23/vnseea:client-latest
@@ -21,6 +27,13 @@ services:
     networks:
       - frontend-net
       - backend-net
+    logging:
+      driver: syslog
+      options:
+        syslog-address: "udp://192.168.1.20:5140"
+        tag: "vnseea-nuxt"
+        mode: "non-blocking"
+
   realtime:
     image: dung23/vnseea:client-latest
     command: ["node", "realtime/notification-server.mjs"]
@@ -33,6 +46,12 @@ services:
     networks:
       - frontend-net
       - backend-net
+    logging:
+      driver: syslog
+      options:
+        syslog-address: "udp://192.168.1.20:5140"
+        tag: "vnseea-realtime"
+        mode: "non-blocking"
     healthcheck:
       test: ["CMD", "wget", "-qO-", "http://127.0.0.1:3015/healthz"]
       interval: 15s
@@ -83,6 +102,12 @@ services:
       - ./admin-panel:/var/www/html/admin-panel:ro
     networks:
       - frontend-net
+    logging:
+      driver: syslog
+      options:
+        syslog-address: "udp://192.168.1.20:5140"
+        tag: "vnseea-nginx"
+        mode: "non-blocking"
 
   mariadb:
     image: mariadb:13.0.2
