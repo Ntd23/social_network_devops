@@ -13,7 +13,9 @@ services:
       - mariadb
 
   nuxt:
-    build: ./client
+    build: 
+      context: ./client
+      network: host
     image: vnseea-client:latest
     restart: unless-stopped
     env_file:

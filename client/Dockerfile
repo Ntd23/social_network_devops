@@ -8,7 +8,7 @@ COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 RUN pnpm install --frozen-lockfile
 
 COPY . .
-RUN NODE_OPTIONS="--max-old-space-size=4608 --dns-result-order=ipv4first" pnpm exec nuxt build
+RUN NODE_OPTIONS="--max-old-space-size=4608 --dns-result-order=ipv4first --no-network-family-autoselection" pnpm exec nuxt build
 
 # Stage 2: Runner (Chạy thực tế - Nhẹ và Bảo mật)
 FROM node:23-alpine as runner
