@@ -1,7 +1,7 @@
 services:
   php-fpm:
     build: .
-    image: vnseea-php:latest
+    image: dung23/vnseea:php:latest
     restart: unless-stopped
     volumes:
       - ./config.php:/var/www/html/config.php:ro
@@ -14,7 +14,7 @@ services:
 
   nuxt:
     build: ./client
-    image: vnseea-client:latest
+    image: dung23/vnseea:client-latest
     restart: unless-stopped
     env_file:
       - ./client/.env
@@ -24,7 +24,7 @@ services:
       - frontend-net
       - backend-net
   realtime:
-    image: vnseea-client:latest
+    image: dung23/vnseea:client-latest
     command: ["node", "realtime/notification-server.mjs"]
     restart: unless-stopped
     env_file:
@@ -43,7 +43,7 @@ services:
       start_period: 20s
 
   push-worker:
-    image: vnseea-php:latest
+    image: dung23/vnseea:php-latest
     command: ["php", "workers/push-delivery-worker.php", "--batch=50", "--idle-ms=500", "--max-memory-mb=192"]
     restart: unless-stopped
     depends_on:
