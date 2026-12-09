@@ -83,7 +83,7 @@ jobs:
 
     - name: 2.4. BUILD - Đóng gói Docker Image mới (Chưa tắt container cũ)
       run: |
-        docker compose build
+        COMPOSE_BAKE=false docker compose build
 
     - name: 2.5. DEPLOY - Khởi chạy các Container với Image mới
       run: |
