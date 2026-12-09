@@ -83,11 +83,12 @@ jobs:
 
     - name: 2.4. BUILD - Đóng gói Docker Image mới (Chưa tắt container cũ)
       run: |
-        COMPOSE_BAKE=false docker compose build
+        docker build --network=host -t vnseea-php:latest .
+        docker build --network=host -t vnseea-client:latest ./client
 
     - name: 2.5. DEPLOY - Khởi chạy các Container với Image mới
       run: |
-        docker compose up -d
+        docker compose up -d --no-build
         docker image prune -f
 
     - name: 2.6. VERIFY (Smoke Test) - Kiểm tra các Container và Cổng Web
