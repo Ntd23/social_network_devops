@@ -23,6 +23,7 @@ jobs:
           php -l api-v2.php
           php -l admincp.php
           php -l workers/push-delivery-worker.php
+          node --test client/scripts/group-call-video-only-contract.test.mjs client/scripts/points-transfer-contract.test.mjs
           touch config.php client/.env
           docker compose config -q
 

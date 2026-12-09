@@ -1,5 +1,5 @@
 # Stage 1: Builder (Biên dịch code Nuxt 3)
-FROM node:23-slim as builder
+FROM node:23-slim AS builder
 WORKDIR /app
 
 RUN corepack enable && corepack prepare pnpm@latest --activate
@@ -10,12 +10,10 @@ RUN pnpm install --frozen-lockfile
 COPY . .
 RUN node --check realtime/notification-server.mjs \
  && pnpm run test:content-audience \
- && pnpm run test:group-call:contract \
- && pnpm run test:points-transfer:contract \
  && NODE_OPTIONS="--max-old-space-size=4608" pnpm exec nuxt build
 
 # Stage 2: Runner (Chạy thực tế - Nhẹ và Bảo mật)
-FROM node:23-slim as runner
+FROM node:23-slim AS runner
 WORKDIR /app
 ENV NODE_ENV=production
 
