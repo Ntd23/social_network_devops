@@ -113,6 +113,16 @@ services:
       - mariadb
     networks:
       - backend-net
+  node-exporter:
+    image: prom/node-exporter:latest
+    restart: unless-stopped
+    ports:
+      - "9100:9100"
+    pid: host
+    volumes:
+      - '/:/host:ro,rslave'
+    command: 
+      - '--path.rootfs=/host'
 
 networks:
   backend-net:
