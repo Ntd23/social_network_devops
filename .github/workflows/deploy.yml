@@ -155,7 +155,7 @@ jobs:
       - name: 3.2. Gắn thư mục lưu trữ ảnh upload & chứng chỉ SSL cố định
         run: |
           mkdir -p $HOME/vnseea-storage/upload $HOME/vnseea-storage/ssl
-          chmod -R 777 $HOME/vnseea-storage/upload
+          chmod 777 $HOME/vnseea-storage/upload
           rm -rf ./upload ./nginx/ssl
           ln -s $HOME/vnseea-storage/upload ./upload
           ln -s $HOME/vnseea-storage/ssl ./nginx/ssl
