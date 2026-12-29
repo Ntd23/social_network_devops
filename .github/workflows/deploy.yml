@@ -55,18 +55,12 @@ jobs:
             client:
               - 'client/**'
             php:
-              - '**'
-              - '!client/**'
-              - '!nginx/**'
-              - '!docker-compose.yaml'
-              - '!.dockerignore'
-              - '!.github/**'
-              - '!**/*.md'
-              - '!**/*.sql'
-              - '!k8s/**'
-              - '!terraform/**'
-            k8s:
-              - 'k8s/**'
+              - '!(client|nginx|k8s|terraform|.github|docs|interview)/**'
+              - '*.php'
+              - '*.phtml'
+              - 'Dockerfile'
+              - 'php.ini'
+              - 'composer.*'
 
   # =========================================================================
   # JOB 2A: CHỈ BUILD PHP KHI CODE PHP THAY ĐỔI (CHẠY SONG SONG VỚI 2B)
