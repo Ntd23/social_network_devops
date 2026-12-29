@@ -1,0 +1,64 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: php-fpm
+  name: php-fpm
+  namespace: vnseea
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: php-fpm
+  strategy: {}
+  template:
+    metadata:
+      labels:
+        app: php-fpm
+    spec:
+      imagePullSecrets:
+      - name: dockerhub-secret
+      containers:
+      - image: dung23/vnseea:php-latest
+        name: php-fpm
+        ports:
+        - containerPort: 9000
+        readinessProbe: 
+          tcpSocket: 
+            port: 9000
+          initialDelaySeconds: 5
+          periodSeconds: 10
+        volumeMounts:
+        - name: media-files
+          mountPath: /var/www/html/upload
+        - name: config-php
+          mountPath:  /var/www/html/config.php
+          subPath:  config.php
+          readOnly: true 
+      volumes:
+      - name: media-files
+        persistentVolumeClaim:
+          claimName: media-pvc
+      - name: config-php
+        secret:
+          secretName: app-secret
+status: {}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  labels:
+    app: php-fpm
+  name: php-fpm
+  namespace: vnseea
+spec:
+  ports:
+  - name: 9000-9000
+    port: 9000
+    protocol: TCP
+    targetPort: 9000
+  selector:
+    app: php-fpm
+  type: ClusterIP
+status:
+  loadBalancer: {}

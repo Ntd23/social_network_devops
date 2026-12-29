@@ -22,3 +22,12 @@ client/Host:
 client/POST
 client/User-Agent:
 .pnpm-store/
+
+# Kubernetes secrets & personal notes
+k8s/secret.yaml
+k8s/*secret*.yaml
+!k8s/secret.yaml.example
+k8s/need_do.txt
+terraform/.terraform/
+terraform/*.tfstate*
+terraform/*.tfvars

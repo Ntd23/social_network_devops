@@ -1,0 +1,41 @@
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: mariadb-backup
+  namespace: vnseea
+spec:
+  jobTemplate:
+    metadata:
+      name: mariadb-backup
+    spec:
+      template:
+        metadata: 
+          labels:
+            app: mariadb-backup
+        spec:
+          containers:
+          - image: mariadb:13.0.2
+            name: mariadb-backup
+            command: ["sh","-c","mariadb-dump --single-transaction -h mariadb -uroot -p$MYSQL_ROOT_PASSWORD $MYSQL_DATABASE | gzip > /backups/vnseea_$(date +%Y%m%d_%H%M%S).sql.gz && find /backups -name '*.sql.gz' -mtime +7 -delete"] 
+            env:
+            - name: MYSQL_DATABASE
+              valueFrom:
+                secretKeyRef: 
+                  name: app-secret
+                  key: MYSQL_DATABASE
+            - name: MYSQL_ROOT_PASSWORD 
+              valueFrom: 
+                secretKeyRef:
+                  name: app-secret
+                  key: MYSQL_ROOT_PASSWORD
+            volumeMounts:
+            - name: mariadb-backup
+              mountPath: /backups
+            resources: {}
+          restartPolicy: OnFailure
+          volumes:
+          - name: mariadb-backup
+            persistentVolumeClaim:
+              claimName: mariadb-backup-pvc
+  schedule: "0 2 * * *"
+status: {}

@@ -24,7 +24,7 @@ concurrency:
 
 jobs:
   # =========================================================================
-  # JOB 1: KIỂM TRA CÚ PHÁP NHANH & PHÂN TÍCH FILE THAY ĐỔI (~20 GIÂY)
+  # JOB 1: KIỂM TRA CÚ PHÁP NHANH & PHÂN TÍCH FILE THAY ĐỔI 
   # =========================================================================
   changes:
     name: 1. CI - Lint, Test & Path Filter
@@ -32,6 +32,7 @@ jobs:
     outputs:
       php: ${{ steps.filter.outputs.php }}
       client: ${{ steps.filter.outputs.client }}
+      k8s: ${{ steps.filter.outputs.k8s }}
 
     steps:
       - name: 1.1. Checkout mã nguồn
@@ -45,8 +46,6 @@ jobs:
           php -l admincp.php
           php -l workers/push-delivery-worker.php
           node --test client/scripts/group-call-video-only-contract.test.mjs client/scripts/points-transfer-contract.test.mjs
-          touch config.php client/.env
-          docker compose config -q
 
       - name: 1.3. Phân tích thư mục thay đổi (Path Filtering)
         uses: dorny/paths-filter@v3
@@ -64,6 +63,10 @@ jobs:
               - '!.github/**'
               - '!**/*.md'
               - '!**/*.sql'
+              - '!k8s/**'
+              - '!terraform/**'
+            k8s:
+              - 'k8s/**'
 
   # =========================================================================
   # JOB 2A: CHỈ BUILD PHP KHI CODE PHP THAY ĐỔI (CHẠY SONG SONG VỚI 2B)
@@ -139,54 +142,39 @@ jobs:
   # JOB 3: DEPLOY TRÊN SERVER (CHẠY KHI 2A/2B THÀNH CÔNG HOẶC ĐƯỢC SKIP)
   # =========================================================================
   cd-deploy:
-    name: 3. CD - Deploy & HTTPS Smoke Test
+    name: 3. CD - Deploy to K3s & Smoke Test
     needs: [changes, build-php, build-client]
     if: |
       !cancelled() &&
       needs.changes.result == 'success' &&
       (needs.build-php.result == 'success' || needs.build-php.result == 'skipped') &&
-      (needs.build-client.result == 'success' || needs.build-client.result == 'skipped')
+      (needs.build-client.result == 'success' || needs.build-client.result == 'skipped') &&
+      (needs.changes.outputs.php == 'true' || needs.changes.outputs.client == 'true' || needs.changes.outputs.k8s == 'true' || github.event_name == 'workflow_dispatch')
     runs-on: self-hosted
 
     steps:
-      - name: 3.1. Đồng bộ file cấu hình về Server
+      - name: 3.1. Checkout mã nguồn
         uses: actions/checkout@v4
 
-      - name: 3.2. Gắn thư mục lưu trữ ảnh upload & chứng chỉ SSL cố định
+      - name: 3.2. Áp dụng Manifest K8s & Rolling Update
         run: |
-          mkdir -p $HOME/vnseea-storage/upload $HOME/vnseea-storage/ssl
-          chmod 777 $HOME/vnseea-storage/upload
-          rm -rf ./upload ./nginx/ssl
-          ln -s $HOME/vnseea-storage/upload ./upload
-          ln -s $HOME/vnseea-storage/ssl ./nginx/ssl
+          kubectl apply -f k8s/
+          if [ "${{ needs.build-php.result }}" = "success" ]; then
+            kubectl rollout restart deployment/php-fpm deployment/push-worker deployment/nginx-gateway -n vnseea
+          fi
+          if [ "${{ needs.build-client.result }}" = "success" ]; then
+            kubectl rollout restart deployment/nuxt deployment/realtime -n vnseea
+          fi
 
-      - name: 3.3. Nạp config.php và client/.env từ Secrets
-        env:
-          SECRET_CONFIG_PHP: ${{ secrets.CONFIG_PHP }}
-          SECRET_CLIENT_ENV: ${{ secrets.CLIENT_ENV }}
+      - name: 3.3. Chờ Pods Ready & Smoke Test qua Traefik Ingress
         run: |
-          printf "%s\n" "$SECRET_CONFIG_PHP" > ./config.php
-          printf "%s\n" "$SECRET_CLIENT_ENV" > ./client/.env
-          grep -q "MEDIA_BASE_URL" ./client/.env || echo "MEDIA_BASE_URL=https://media.vnseea.vn" >> ./client/.env
-          grep -q "NUXT_ALLOWED_HOSTS" ./client/.env || echo "NUXT_ALLOWED_HOSTS=192.168.1.223,vnseea-docker.duckdns.org,localhost" >> ./client/.env
-
-      - name: 3.4. Pull Image mới (nếu có) & Khởi chạy hệ thống
-        env:
-          DH_USER: ${{ secrets.DOCKERHUB_USERNAME }}
-          DH_TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
-        run: |
-          echo "$DH_TOKEN" | docker login -u "$DH_USER" --password-stdin
-          docker compose pull
-          docker compose up -d --remove-orphans
-          docker logout
-          docker image prune -f
-
-      - name: 3.5. Smoke Test nghiệm thu HTTPS (Tự in log Nginx nếu lỗi)
-        run: |
-          sleep 10
-          docker compose ps
-          if ! curl -fkSsI https://127.0.0.1; then
-            echo "❌ Cổng HTTPS 443 chưa phản hồi! Log chi tiết của Nginx:"
-            docker compose logs --tail=30 nginx
+          for deploy in mariadb redis php-fpm nuxt realtime nginx-gateway; do
+            kubectl rollout status deployment/$deploy -n vnseea --timeout=180s
+          done
+          sleep 5
+          if ! curl -fsSI -H "Host: vnseea.local" http://127.0.0.1; then
+            echo "❌ Cổng Ingress HTTP 80 chưa phản hồi! Trạng thái Pods hiện tại:"
+            kubectl get pods -n vnseea
+            kubectl logs deploy/nginx-gateway -n vnseea --tail=30
             exit 1
           fi

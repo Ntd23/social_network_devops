@@ -1,0 +1,25 @@
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: mariadb-netpol
+  namespace: vnseea
+spec:
+  podSelector:
+    matchLabels:
+      app: mariadb
+  policyTypes:
+  - Ingress
+  ingress:
+  - from:
+    - podSelector:
+        matchLabels:
+          app: php-fpm
+    - podSelector:
+        matchLabels:
+          app: push-worker  
+    - podSelector:
+        matchLabels:
+          app: mariadb-backup                
+    ports:
+    - protocol: TCP
+      port: 3306

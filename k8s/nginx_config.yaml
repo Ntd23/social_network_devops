@@ -1,0 +1,110 @@
+apiVersion: v1
+data:
+  default.conf: "limit_req_zone $binary_remote_addr zone=api_limit:10m rate=10r/s;\r\nlimit_conn_zone
+    $binary_remote_addr zone=conn_limit:10m;\r\n\r\nserver {\r\n    server_name vnseea.local
+    _;\r\n\r\n    client_max_body_size 512M;\r\n    charset utf-8;\r\n    listen 80;\r\n\r\n
+    \   root /var/www/html;\r\n    index index.php index.html index.htm;\r\n\r\n    location
+    ^~ /.well-known/ {\r\n        try_files $uri /;\r\n    }\r\n\r\n    location =
+    /favicon.ico {\r\n        access_log off;\r\n        log_not_found off;\r\n    }\r\n\r\n
+    \   # 1. Phân luồng sang container Realtime (Socket.IO cổng 3015)\r\n    location
+    ^~ /realtime/ {\r\n        proxy_pass http://realtime:3015/;\r\n        proxy_http_version
+    1.1;\r\n        proxy_set_header Host $host;\r\n        proxy_set_header X-Real-IP
+    $remote_addr;\r\n        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;\r\n
+    \       proxy_set_header X-Forwarded-Proto $scheme;\r\n        proxy_set_header
+    Upgrade $http_upgrade;\r\n        proxy_set_header Connection \"upgrade\";\r\n
+    \       proxy_buffering off;\r\n    }\r\n    location /mobile-socket/socket.io/
+    {\r\n        proxy_pass http://127.0.0.1:3026/socket.io/;\r\n        proxy_http_version
+    1.1;\r\n        proxy_set_header Upgrade $http_upgrade;\r\n        proxy_set_header
+    Connection \"upgrade\";\r\n\r\n        proxy_set_header Host $host;\r\n        proxy_set_header
+    X-Real-IP $remote_addr;\r\n        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;\r\n
+    \       proxy_set_header X-Forwarded-Proto $scheme;\r\n        proxy_read_timeout
+    86400;\r\n        proxy_send_timeout 86400;\r\n        proxy_buffering off;\r\n
+    \   }\r\n    location /socket.io/ {\r\n        proxy_pass http://realtime:3015/socket.io/;\r\n
+    \       proxy_http_version 1.1;\r\n        proxy_set_header Upgrade $http_upgrade;\r\n
+    \       proxy_set_header Connection \"upgrade\";\r\n        proxy_set_header Host
+    $host;\r\n        proxy_set_header X-Real-IP $remote_addr;\r\n        proxy_set_header
+    X-Forwarded-For $proxy_add_x_forwarded_for;\r\n        proxy_set_header X-Forwarded-Proto
+    $scheme;\r\n        proxy_read_timeout 86400;\r\n        proxy_send_timeout 86400;\r\n
+    \       proxy_buffering off;\r\n    }\r\n\r\n    # 2. Chặn truy cập các thư mục
+    nhạy cảm\r\n    location ~ /\\. {\r\n        deny all;\r\n        access_log off;\r\n
+    \       log_not_found off;\r\n    }\r\n\r\n    location ~ /cache {\r\n        deny
+    all;\r\n        return 404;\r\n    }\r\n\r\n    location /sources {\r\n        deny
+    all;\r\n        return 404;\r\n    }\r\n\r\n    location /nodejs {\r\n        deny
+    all;\r\n        return 404;\r\n    }\r\n    # 3. Phục vụ trực tiếp các file tĩnh
+    (Ảnh upload, Giao diện themes, Assets)\r\n    location /adminPages/ {\r\n        alias
+    /var/www/html/admin-panel/;\r\n    }\r\n\r\n    location ^~ /upload/ {\r\n        try_files
+    $uri =404;\r\n\r\n        open_file_cache off;\r\n        expires 30d;\r\n        access_log
+    off;\r\n    }\r\n\r\n    location ^~ /themes/ {\r\n        try_files $uri =404;\r\n\r\n
+    \       expires 1y;\r\n        add_header Cache-Control \"public, max-age=31536000,
+    immutable\" always;\r\n        access_log off;\r\n    }\r\n\r\n    location ^~
+    /assets/ {\r\n        try_files $uri =404;\r\n\r\n        expires 1y;\r\n        add_header
+    Cache-Control \"public, max-age=31536000, immutable\" always;\r\n        access_log
+    off;\r\n    }\r\n\r\n    location ^~ /_nuxt/ {\r\n        proxy_pass http://nuxt:3000;\r\n
+    \       proxy_http_version 1.1;\r\n        proxy_set_header Host $host;\r\n        proxy_set_header
+    X-Real-IP $remote_addr;\r\n        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;\r\n
+    \       proxy_set_header X-Forwarded-Proto $scheme;\r\n        proxy_set_header
+    Upgrade $http_upgrade;\r\n        proxy_set_header Connection \"upgrade\";\r\n
+    \       proxy_buffering off;\r\n    }\r\n\r\n    location ^~ /__vite_ping {\r\n
+    \       proxy_pass http://nuxt:3000;\r\n        proxy_http_version 1.1;\r\n        proxy_set_header
+    Host $host;\r\n        proxy_set_header X-Forwarded-Proto $scheme;\r\n        proxy_set_header
+    Upgrade $http_upgrade;\r\n        proxy_set_header Connection \"upgrade\";\r\n
+    \       proxy_buffering off;\r\n    }\r\n\r\n    location ^~ /@vite/ {\r\n        proxy_pass
+    http://nuxt:3000;\r\n        proxy_http_version 1.1;\r\n        proxy_set_header
+    Host $host;\r\n        proxy_set_header X-Forwarded-Proto $scheme;\r\n        proxy_set_header
+    Upgrade $http_upgrade;\r\n        proxy_set_header Connection \"upgrade\";\r\n
+    \       proxy_buffering off;\r\n    }\r\n\r\n    location ^~ /@id/ {\r\n        proxy_pass
+    http://nuxt:3000;\r\n        proxy_http_version 1.1;\r\n        proxy_set_header
+    Host $host;\r\n        proxy_set_header X-Forwarded-Proto $scheme;\r\n        proxy_set_header
+    Upgrade $http_upgrade;\r\n        proxy_buffering off;\r\n    }\r\n\r\n    location
+    ^~ /@fs/ {\r\n        proxy_pass http://nuxt:3000;\r\n        proxy_http_version
+    1.1;\r\n        proxy_set_header Host $host;\r\n        proxy_set_header X-Forwarded-Proto
+    $scheme;\r\n        proxy_set_header Upgrade $http_upgrade;\r\n        proxy_set_header
+    Connection \"upgrade\";\r\n        proxy_buffering off;\r\n    }\r\n\r\n    location
+    = /robots.txt {\r\n        proxy_pass http://nuxt:3000;\r\n        proxy_http_version
+    1.1;\r\n        proxy_set_header Host $host;\r\n        proxy_set_header X-Forwarded-Proto
+    $scheme;\r\n    }\r\n\r\n    location = /sitemap.xml {\r\n        proxy_pass http://nuxt:3000;\r\n
+    \       proxy_http_version 1.1;\r\n        proxy_set_header Host $host;\r\n        proxy_set_header
+    X-Forwarded-Proto $scheme;\r\n    }\r\n\r\n    location ^~ /_api/ {\r\n        limit_req
+    zone=api_limit burst=20 nodelay;\r\n        limit_conn conn_limit 15;\r\n        limit_req_status
+    429;\r\n        proxy_pass http://nuxt:3000;\r\n        proxy_http_version 1.1;\r\n
+    \       proxy_set_header Host $host;\r\n        proxy_set_header X-Real-IP $remote_addr;\r\n
+    \       proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;\r\n        proxy_set_header
+    X-Forwarded-Proto $scheme;\r\n        proxy_set_header Upgrade $http_upgrade;\r\n
+    \       proxy_set_header Connection \"upgrade\";\r\n        proxy_buffering off;\r\n
+    \   }\r\n\r\n    location ^~ /api/_nuxt_icon/ {\r\n        proxy_pass http://nuxt:3000;\r\n
+    \       proxy_http_version 1.1;\r\n        proxy_set_header Host $host;\r\n        proxy_set_header
+    X-Real-IP $remote_addr;\r\n        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;\r\n
+    \       proxy_set_header X-Forwarded-Proto $scheme;\r\n        proxy_set_header
+    Upgrade $http_upgrade;\r\n        proxy_set_header Connection \"upgrade\";\r\n
+    \       proxy_buffering off;\r\n    }\r\n\r\n    # 5. Phân luồng các đường dẫn
+    Admin và API PHP về container php-fpm (cổng 9000)\r\n    location = /admincp {\r\n
+    \       rewrite ^ /admincp.php last;\r\n    }\r\n\r\n    location /admincp {\r\n
+    \       rewrite ^/admincp/(.*)$ /admincp.php?page=$1 last;\r\n    }\r\n\r\n    location
+    /admin {\r\n        rewrite ^/admin-cp$ /admincp.php last;\r\n        rewrite
+    ^/admin-cp/(.*)$ /admincp.php?page=$1 last;\r\n        rewrite ^/admin/ads/edit/(\\d+)(/?|)$
+    /index.php?link1=manage-ads&id=$1 last;\r\n    }\r\n\r\n    location /api {\r\n
+    \       limit_req zone=api_limit burst=20 nodelay;\r\n        limit_conn conn_limit
+    15;\r\n        limit_req_status 429;\r\n\r\n        rewrite ^/api(/?|)$ /api-v2.php
+    last;\r\n        rewrite ^/api/([^\\/]+)(\\/|)$ /api-v2.php?type=$1 last;\r\n
+    \   }\r\n\r\n    location ~ ^/(ajax_loading|requests|login-with|call|call_livekit|call_group_livekit|call_jitsi|cron-job|OneSignalSDKWorker|api-v2|api|app_api|admin_load|system_status|updater)\\.php$
+    {\r\n        limit_req zone=api_limit burst=20 nodelay;\r\n        limit_conn
+    conn_limit 15;\r\n        limit_req_status 429;\r\n        fastcgi_pass php-fpm:9000;\r\n
+    \       fastcgi_index index.php;\r\n        include fastcgi_params;\r\n        fastcgi_param
+    SCRIPT_FILENAME $document_root$fastcgi_script_name;\r\n        fastcgi_param DOCUMENT_ROOT
+    $document_root;\r\n        fastcgi_param HTTPS $https if_not_empty;\r\n        fastcgi_buffer_size
+    64k;\r\n        fastcgi_buffers 16 64k;\r\n        fastcgi_busy_buffers_size 128k;\r\n
+    \   }\r\n\r\n    location ~ \\.php$ {\r\n        fastcgi_pass php-fpm:9000;\r\n
+    \       fastcgi_index index.php;\r\n        include fastcgi_params;\r\n        fastcgi_param
+    SCRIPT_FILENAME $document_root$fastcgi_script_name;\r\n        fastcgi_param DOCUMENT_ROOT
+    $document_root;\r\n        fastcgi_param HTTPS $https if_not_empty;\r\n    }\r\n\r\n
+    \   location / {\r\n        proxy_pass http://nuxt:3000;\r\n        proxy_http_version
+    1.1;\r\n        proxy_set_header Host $host;\r\n        proxy_set_header X-Real-IP
+    $remote_addr;\r\n        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;\r\n
+    \       proxy_set_header X-Forwarded-Proto $scheme;\r\n        proxy_set_header
+    Upgrade $http_upgrade;\r\n        proxy_set_header Connection \"upgrade\";\r\n
+    \       proxy_buffering off;\r\n    }\r\n\r\n\r\n    rewrite /awstats/awstats.pl
+    /cgi-bin/awstats.pl;\r\n    rewrite /awstats/awstats.pl /cgi-bin/awstats.pl;\r\n}\r\n"
+kind: ConfigMap
+metadata:
+  name: nginx-config
+  namespace: vnseea

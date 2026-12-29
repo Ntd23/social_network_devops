@@ -1,0 +1,83 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: nuxt
+  name: nuxt
+  namespace: vnseea
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: nuxt
+  strategy: {}
+  template:
+    metadata:
+      labels:
+        app: nuxt
+    spec:
+      imagePullSecrets:
+      - name: dockerhub-secret
+      containers:
+      - image: dung23/vnseea:client-latest
+        name: nuxt
+        ports:
+        - containerPort: 3000
+        readinessProbe:
+          httpGet:
+            path: /favicon.ico
+            port: 3000
+          initialDelaySeconds: 5
+          periodSeconds: 10
+        livenessProbe :
+          httpGet:
+            path: /favicon.ico
+            port: 3000
+          initialDelaySeconds: 15
+          periodSeconds: 20
+        env:
+        - name: NUXT_BACKEND_SERVER_KEY
+          valueFrom:
+            secretKeyRef:
+              name: app-secret
+              key: NUXT_BACKEND_SERVER_KEY
+        - name: REALTIME_SECRET
+          valueFrom:
+            secretKeyRef:
+              name: app-secret
+              key: REALTIME_SECRET  
+        - name: NUXT_SCRIPTS_PROXY_SECRET 
+          valueFrom:
+            secretKeyRef:
+              name: app-secret
+              key: NUXT_SCRIPTS_PROXY_SECRET                             
+        envFrom:
+        - configMapRef: 
+            name: app-config
+        resources: 
+          requests:
+            cpu: "100m"
+            memory: "256Mi"
+          limits:
+            cpu: "500m"
+            memory: "512Mi"
+status: {}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  labels:
+    app: nuxt
+  name: nuxt
+  namespace: vnseea
+spec:
+  ports:
+  - name: 3000-3000
+    port: 3000
+    protocol: TCP
+    targetPort: 3000
+  selector:
+    app: nuxt
+  type: ClusterIP
+status:
+  loadBalancer: {}

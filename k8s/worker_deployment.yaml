@@ -1,0 +1,34 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: push-worker
+  name: push-worker
+  namespace: vnseea
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: push-worker
+  strategy: {}
+  template:
+    metadata:
+      labels:
+        app: push-worker
+    spec:
+      imagePullSecrets:
+      - name: dockerhub-secret
+      containers:
+      - image: dung23/vnseea:php-latest
+        name: push-worker
+        command: ["php", "workers/push-delivery-worker.php", "--batch=50", "--idle-ms=500", "--max-memory-mb=192"]
+        volumeMounts:
+        - name: push-worker
+          mountPath:  /var/www/html/config.php
+          subPath: config.php
+          readOnly: true
+      volumes:
+      - name: push-worker
+        secret: 
+          secretName: app-secret
+status: {}

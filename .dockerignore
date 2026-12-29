@@ -10,3 +10,5 @@ config.php
 sess_*
 docker-compose.yaml
 nginx
+k8s
+terraform

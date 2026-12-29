@@ -1,0 +1,74 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: realtime
+  name: realtime
+  namespace: vnseea
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: realtime
+  strategy: {}
+  template:
+    metadata:
+      labels:
+        app: realtime
+    spec:
+      imagePullSecrets:
+      - name: dockerhub-secret
+      containers:
+      - image: dung23/vnseea:client-latest
+        name: realtime
+        ports:
+        - containerPort: 3015
+        command: ["node", "realtime/notification-server.mjs"]
+        readinessProbe:
+          httpGet:
+            path: /healthz
+            port: 3015
+          initialDelaySeconds: 15
+          periodSeconds: 20
+        livenessProbe:
+          httpGet:
+            path: /healthz
+            port: 3015
+          initialDelaySeconds: 15
+          periodSeconds: 20
+        env:
+        - name: REALTIME_SECRET 
+          valueFrom:
+            secretKeyRef:
+              name: app-secret
+              key: REALTIME_SECRET 
+        envFrom:
+        - configMapRef: 
+            name: app-config
+        resources: 
+          requests:
+            cpu: "50m"
+            memory: "128Mi"
+          limits:
+            cpu: "200m"
+            memory: "256Mi"
+status: {}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  labels:
+    app: realtime
+  name: realtime
+  namespace: vnseea
+spec:
+  ports:
+  - name: 3015-3015
+    port: 3015
+    protocol: TCP
+    targetPort: 3015
+  selector:
+    app: realtime
+  type: ClusterIP
+status:
+  loadBalancer: {}
