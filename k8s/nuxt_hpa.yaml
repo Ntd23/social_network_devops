@@ -9,7 +9,7 @@ spec:
   - resource:
       name: cpu
       target:
-        averageUtilization: 60
+        averageUtilization: 80
         type: Utilization
     type: Resource
   minReplicas: 1
