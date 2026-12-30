@@ -1,0 +1,32 @@
+name: Terraform CI/CD on K3S
+
+on:
+  push:
+    branches:
+    - main
+    paths:
+      - 'terraform/**'
+      - '.github/workflows/terraform.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: vnseea-terraform-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  terraform:
+    runs-on: self-hosted
+    defaults:
+      run:
+        working-directory: ./terraform
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          terraform fmt -check
+          terraform init -backend-config="path=$HOME/terraform-state/vnseea-k3s.tfstate" -reconfigure
+          terraform validate
+          terraform plan -out=tfplan
+          terraform apply -auto-approve tfplan
+          kubectl rollout status daemonset/node-exporter -n monitoring --timeout=120s
+          curl -fsSo /dev/null http://127.0.0.1:9100/metrics
+  

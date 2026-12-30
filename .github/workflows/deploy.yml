@@ -61,6 +61,8 @@ jobs:
               - 'Dockerfile'
               - 'php.ini'
               - 'composer.*'
+            k8s:
+              - 'k8s/**'              
 
   # =========================================================================
   # JOB 2A: CHỈ BUILD PHP KHI CODE PHP THAY ĐỔI (CHẠY SONG SONG VỚI 2B)
