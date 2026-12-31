@@ -23,49 +23,70 @@ resource "kubernetes_limit_range_v1" "monitoring_limits" {
     }
   }
 }
-resource "kubernetes_daemon_set_v1" "node_exporter" {
+resource "kubernetes_limit_range_v1" "vnseea_limits" {
   metadata {
-    name      = "node-exporter"
-    namespace = kubernetes_namespace_v1.monitoring.metadata[0].name
+    name      = "vnseea-default-limits"
+    namespace = kubernetes_namespace_v1.vnseea.metadata[0].name
   }
   spec {
-    selector {
-      match_labels = {
-        app = "node-exporter"
+    limit {
+      type = "Container"
+      default_request = {
+        cpu    = "25m"
+        memory = "64Mi"
       }
-    }
-    template {
-      metadata {
-        labels = {
-          app = "node-exporter"
-        }
-      }
-      spec {
-        host_network = true
-        host_pid     = true
-        container {
-          name  = "node-exporter"
-          image = var.node_exporter_image
-          args  = ["--path.rootfs=/host"]
-          port {
-            container_port = 9100
-            host_port      = 9100
-            name           = "metrics"
-          }
-          volume_mount {
-            name       = "host-root"
-            mount_path = "/host"
-            read_only  = true
-          }
-        }
-        volume {
-          name = "host-root"
-          host_path {
-            path = "/"
-          }
-        }
+      default = {
+        cpu    = "500m"
+        memory = "768Mi"
       }
     }
   }
 }
-
+resource "kubernetes_resource_quota_v1" "vnseea_quota" {
+  metadata {
+    name      = "vnseea-quota"
+    namespace = kubernetes_namespace_v1.vnseea.metadata[0].name
+  }
+  spec {
+    hard = {
+      "requests.cpu"         = "3"
+      "limits.cpu"           = "12"
+      "requests.memory"      = "3Gi"
+      "limits.memory"        = "8Gi"
+      pods                   = "20"
+      persistentvolumeclaims = "5"
+    }
+  }
+}
+resource "kubernetes_config_map_v1" "coredns_custom" {
+  metadata {
+    name      = "coredns-custom"
+    namespace = "kube-system"
+  }
+  data = {
+    "vnseea.override" = "rewrite name vnseea.local nginx-gateway.vnseea.svc.cluster.local\n"
+  }
+}
+removed {
+  from = kubernetes_daemon_set_v1.node_exporter
+  lifecycle {
+    destroy = false
+  }
+}
+import {
+  to = kubernetes_namespace_v1.vnseea
+  id = "vnseea"
+}
+import {
+  to = kubernetes_config_map_v1.coredns_custom
+  id = "kube-system/coredns-custom"
+}
+resource "kubernetes_namespace_v1" "vnseea" {
+  metadata {
+    name = var.app_namespace
+    labels = {
+      "app.kubernetes.io/managed-by" = "terraform"
+      environment                    = var.environment
+    }
+  }
+}

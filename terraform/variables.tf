@@ -6,8 +6,8 @@ variable "monitoring_namespace" {
   default = "monitoring"
   type    = string
 }
-variable "node_exporter_image" {
-  default = "prom/node-exporter:v1.8.2"
+variable "app_namespace" {
+  default = "vnseea"
   type    = string
 }
 variable "environment" {
