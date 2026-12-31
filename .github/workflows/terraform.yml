@@ -26,7 +26,10 @@ jobs:
           terraform init -backend-config="path=$HOME/terraform-state/vnseea-k3s.tfstate" -reconfigure
           terraform validate
           terraform plan -out=tfplan
+          terraform plan -out=tfplan
+          terraform apply -auto-approve tfplan
+          kubectl get ns vnseea monitoring --show-labels
+          kubectl describe resourcequota vnseea-quota -n vnseea          
           kubectl get ns vnseea monitoring --show-labels
           kubectl describe resourcequota vnseea-quota -n vnseea
-          curl -fsSo /dev/null http://127.0.0.1:9100/metrics
   

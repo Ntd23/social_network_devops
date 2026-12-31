@@ -166,9 +166,9 @@ jobs:
         run: |
           for deploy in mariadb redis php-fpm nuxt realtime nginx-gateway; do
             kubectl rollout status deployment/$deploy -n vnseea --timeout=180s
-            kubectl rollout status daemonset/node-exporter -n monitoring --timeout=120s
-            curl -fsSo /dev/null http://127.0.0.1:9100/metrics            
           done
+          kubectl rollout status daemonset/node-exporter -n monitoring --timeout=120s
+          curl -fsSo /dev/null http://127.0.0.1:9100/metrics            
           sleep 5
           if ! curl -fsSI -H "Host: vnseea.local" http://127.0.0.1; then
             echo "❌ Cổng Ingress HTTP 80 chưa phản hồi! Trạng thái Pods hiện tại:"
