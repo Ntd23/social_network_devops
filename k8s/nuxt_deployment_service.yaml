@@ -29,12 +29,16 @@ spec:
             port: 3000
           initialDelaySeconds: 5
           periodSeconds: 10
+          timeoutSeconds: 5
+          failureThreshold: 3
         livenessProbe :
           httpGet:
             path: /favicon.ico
             port: 3000
-          initialDelaySeconds: 15
+          initialDelaySeconds: 30
           periodSeconds: 20
+          timeoutSeconds: 5
+          failureThreshold: 3
         env:
         - name: NUXT_BACKEND_SERVER_KEY
           valueFrom:

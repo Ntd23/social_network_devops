@@ -30,12 +30,16 @@ spec:
             port: 3015
           initialDelaySeconds: 15
           periodSeconds: 20
+          timeoutSeconds: 5
+          failureThreshold: 3
         livenessProbe:
           httpGet:
             path: /healthz
             port: 3015
           initialDelaySeconds: 15
           periodSeconds: 20
+          timeoutSeconds: 5
+          failureThreshold: 3          
         env:
         - name: REALTIME_SECRET 
           valueFrom:
