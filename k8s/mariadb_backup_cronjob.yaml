@@ -16,7 +16,23 @@ spec:
           containers:
           - image: mariadb:13.0.2
             name: mariadb-backup
-            command: ["sh","-c","mariadb-dump --single-transaction -h mariadb -uroot -p$MYSQL_ROOT_PASSWORD $MYSQL_DATABASE | gzip > /backups/vnseea_$(date +%Y%m%d_%H%M%S).sql.gz && find /backups -name '*.sql.gz' -mtime +7 -delete"] 
+            command: 
+            - bash
+            - -c
+            - |
+              set -eo pipefail
+              until mariadb-admin -h mariadb -uroot -p"$MYSQL_ROOT_PASSWORD" ping --silent; do
+                echo "Waiting for CNI NetworkPolicy & MariaDB..."
+                sleep 1
+              done
+              FILE="/backups/vnseea_$(date +%Y%m%d_%H%M%S).sql.gz"
+              mariadb-dump --single-transaction -h mariadb -uroot -p"$MYSQL_ROOT_PASSWORD" "$MYSQL_DATABASE" | gzip > "$FILE"
+              if [ "$(stat -c%s "$FILE")" -lt 1024 ]; then
+                rm -f "$FILE"
+                echo "Backup file too small, aborting!" >&2
+                exit 1
+              fi
+              find /backups -name '*.sql.gz' \( -mtime +7 -o -size -1k \) -delete              
             env:
             - name: MYSQL_DATABASE
               valueFrom:
