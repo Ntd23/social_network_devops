@@ -35,6 +35,9 @@ spec:
           mountPath:  /var/www/html/config.php
           subPath:  config.php
           readOnly: true 
+        envFrom:
+        - configMapRef:
+            name: app-config
       volumes:
       - name: media-files
         persistentVolumeClaim:
