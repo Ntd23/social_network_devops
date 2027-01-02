@@ -32,7 +32,7 @@ spec:
                 echo "Backup file too small, aborting!" >&2
                 exit 1
               fi
-              find /backups -name '*.sql.gz' \( -mtime +7 -o -size -1k \) -delete              
+              find /backups -name '*.sql.gz' \( -mtime +7 -o -size -1024c \) -delete              
             env:
             - name: MYSQL_DATABASE
               valueFrom:

@@ -164,7 +164,8 @@ jobs:
 
       - name: 3.3. Chờ Pods Ready & Smoke Test qua Traefik Ingress
         run: |
-          for deploy in mariadb redis php-fpm nuxt realtime nginx-gateway; do
+          kubectl rollout status statefulset/mariadb -n vnseea --timeout=180s
+          for deploy in redis php-fpm nuxt realtime nginx-gateway; do
             kubectl rollout status deployment/$deploy -n vnseea --timeout=180s
           done
           kubectl rollout status daemonset/node-exporter -n monitoring --timeout=120s
